@@ -28,3 +28,4 @@ client, together with Player Animator. Buddycards is not required.
 
 To use it from your addon: add `cardbound` as a dependency in your `mods.toml`, and put the framework jar in your `libs/` folder if you call
 the Java API. Data-only addons need none of that (see docs/ADDON_GUIDE.md).
+# cardbound
