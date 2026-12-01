@@ -18,6 +18,7 @@ import net.minecraftforge.network.NetworkHooks;
 import org.jetbrains.annotations.Nullable;
 
 import java.util.List;
+import java.util.function.Consumer;
 
 /**
  * A Binder: 54 slots (stacks up to 64) for collecting cards. {@code cardbound:binder} takes any card; a set binder
@@ -97,5 +98,15 @@ public class BinderItem extends Item implements CardDyeable {
             for (int i = 0; i < list.size(); i++) n += ItemStack.of(list.getCompound(i)).getCount();
         }
         tip.add(Component.translatable(any ? "item.cardbound.binder.count.items" : "item.cardbound.binder.count", n).withStyle(ChatFormatting.DARK_GRAY));
+    }
+    /** Held like a book being read: both arms come up in front of the chest (the two handed crossbow hold). The item model's thirdperson display is set to match. */
+    @Override
+    public void initializeClient(Consumer<net.minecraftforge.client.extensions.common.IClientItemExtensions> consumer) {
+        consumer.accept(new net.minecraftforge.client.extensions.common.IClientItemExtensions() {
+            @Override
+            public net.minecraft.client.model.HumanoidModel.ArmPose getArmPose(net.minecraft.world.entity.LivingEntity entity, InteractionHand hand, ItemStack stack) {
+                return net.minecraft.client.model.HumanoidModel.ArmPose.CROSSBOW_HOLD;
+            }
+        });
     }
 }

@@ -574,6 +574,8 @@ public class PackRevealScreen extends Screen {
             int y = (int) (height / 2f + bigSize() * 0.375f + 8);
             gg.drawCenteredString(font, s.getHoverName().copy().withStyle(s.getRarity().color), width / 2, y, 0xFFFFFF);
             gg.drawCenteredString(font, CardInfo.rarityStrengthLine(s), width / 2, y + 11, 0xFFAAAAAA);
+            if (CardMeta.foil(s) > 0)                                                        // only this card, and only once it is face up
+                gg.drawCenteredString(font, Component.literal("FOIL!").withStyle(net.minecraft.network.chat.Style.EMPTY.withColor(Mth.hsvToRgb((time * 0.02f) % 1f, 0.55f, 1f))), width / 2, y + 22, 0xFFFFFF);
         }
 
         pose.pushPose();

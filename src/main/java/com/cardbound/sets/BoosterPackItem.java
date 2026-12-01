@@ -130,12 +130,9 @@ public class BoosterPackItem extends Item {
             if (rng.nextInt(100) < FOIL_PERCENT) CardMeta.setFoil(location, Packs.rollFoil(rng));      // same chance as any card; never forced
             cards.add(location);
         }
-        boolean foil = false;
-        for (ItemStack card : cards) {
-            foil |= CardMeta.foil(card) > 0;
+        for (ItemStack card : cards)
             if (!player.getInventory().add(card.copy())) player.drop(card.copy(), false);
-        }
-        if (foil) player.displayClientMessage(Component.translatable("message.cardbound.booster.foil"), true);
+        // no "foil" message here: every pack holds a foil, so it said the same thing every time and before the cards were even turned. The pack opening screen marks the foil card itself.
         level.playSound(null, player.blockPosition(), SoundEvents.PLAYER_LEVELUP, SoundSource.PLAYERS, 0.5f, 1.6f);
         if (player instanceof ServerPlayer sp) PackReveal.send(sp, cards);
         if (!player.getAbilities().instabuild) pack.shrink(1);

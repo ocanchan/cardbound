@@ -135,7 +135,14 @@ public class BinderScreen extends AbstractContainerScreen<CardStorageMenu> {
         float top = 36, bottom = tabY - 4;
         float fit = Math.min((width - 90f) / (2 * HALF_W + 1f), (bottom - top) / (BOARD_H + 1f));
         float rise = ease(Mth.clamp(openT * 3f, 0f, 1f));                              // the book comes up from where the hand held it...
-        u = Math.max(4f, Math.min(fit, 34f)) * (0.7f + 0.3f * rise);
+        float uFinal = Math.max(4f, Math.min(fit, 34f));
+        // Tell recipe viewers (EMI, JEI) where this screen's own area is: the book and the tray, full height. They place their panels and search box
+        // around the container bounds, and the default 176 x 166 box left them on top of the tray (a click on the hotbar went to the search field).
+        imageWidth = Math.max(178, Math.round(2 * (HALF_W + 0.5f) * uFinal));
+        imageHeight = height;
+        leftPos = Math.round((width - imageWidth) / 2f);
+        topPos = 0;
+        u = uFinal * (0.7f + 0.3f * rise);
         float cx = width / 2f - (1f - ease(openT)) * (HALF_W / 2f) * u;               // ...closed it sits on the right half; opening slides it to the middle
         bx = cx + (1f - rise) * width * 0.22f;
         by = (top + bottom) / 2f + (1f - rise) * height * 0.30f;
@@ -193,7 +200,7 @@ public class BinderScreen extends AbstractContainerScreen<CardStorageMenu> {
         return null;
     }
 
-    private float[] tabRect() { return new float[]{width / 2f - 45, tabY, 90, 10}; }
+    private float[] tabRect() { return new float[]{width / 2f - 20, tabY, 40, 10}; }
 
     private float[] navBtn(int dir) {
         float x = dir < 0 ? bx - HALF_W * u - 28 : bx + HALF_W * u + 10;
@@ -451,7 +458,13 @@ public class BinderScreen extends AbstractContainerScreen<CardStorageMenu> {
         g.fill(tx + 1, ty + 1, tx + tw - 1, ty + th - 1, hov ? 0xFF7A7DAA : 0xFF6F6F6F);
         g.fill(tx + 1, ty + 1, tx + tw - 1, ty + 2, hov ? 0xFFB3B6E6 : 0xFFA0A0A0);
         g.fill(tx + 1, ty + th - 2, tx + tw - 1, ty + th - 1, hov ? 0xFF4A4C73 : 0xFF3A3A3A);
-        g.drawCenteredString(font, trayShown > 0.5f ? "v Inventory [Tab]" : "^ Inventory [Tab]", width / 2, ty + 1, hov ? 0xFFFFFFA0 : 0xFFFFFFFF);
+        String label = trayShown > 0.5f ? "Close" : "Open";                              // the button's job right now, in a small font
+        float ts = 0.75f;
+        g.pose().pushPose();
+        g.pose().translate(width / 2f, ty + (th - 8 * ts) / 2f + 0.5f, 0);
+        g.pose().scale(ts, ts, 1f);
+        g.drawCenteredString(font, label, 0, 0, hov ? 0xFFFFFFA0 : 0xFFFFFFFF);
+        g.pose().popPose();
         if (trayShown < 0.01f) return;
         panel(g, trayX - 8, trayY - 8, trayX + 170, trayY + 80);
         for (Slot sl : menu.slots) {
@@ -547,6 +560,11 @@ public class BinderScreen extends AbstractContainerScreen<CardStorageMenu> {
         boolean onTray = mx >= trayX - 8 && mx <= trayX + 170 && my >= trayY - 8 && my <= trayY + 80;
         if (!menu.getCarried().isEmpty() && !onBinder && !onTray) slotClicked(null, -999, btn, ClickType.PICKUP);
         return true;
+    }
+
+    /** True if this point is in the binder's own column (book and tray). Anything beside it belongs to other mods' panels. Used by {@link BinderInputGuard}. */
+    boolean ownsPoint(double mx, double my) {
+        return mx >= leftPos && mx < leftPos + imageWidth && my >= 0 && my < height;
     }
 
     @Override public boolean mouseReleased(double mx, double my, int btn) { return true; }

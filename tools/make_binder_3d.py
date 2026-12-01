@@ -70,7 +70,8 @@ def elements():
 
 # (rotation, translation, scale) per view. Set against a software preview, never in game: change these and re-run if it sits wrong.
 HAND_FP = {'rotation': [-10, 28, 0], 'translation': [-1.5, 3.5, -1.5], 'scale': [0.5, 0.5, 0.5]}   # y 9.5 floated at eye height; vanilla held items sit ~3
-HAND_TP = {'rotation': [90, 0, 0], 'translation': [0.0, 1.5, 2.0], 'scale': [0.5, 0.5, 0.5]}
+# Held like a book being read: the arms are raised (BinderItem arm pose), so the hand's axes are turned 90 degrees from a hanging arm. Rotation 0,180,0 stands the book up with its cover facing away from the reader.
+HAND_TP = {'rotation': [0, 180, 0], 'translation': [0.0, 3.5, 0.0], 'scale': [0.8, 0.8, 0.8]}
 DISPLAY = {
     'thirdperson_righthand': HAND_TP, 'thirdperson_lefthand': HAND_TP,
     'firstperson_righthand': HAND_FP, 'firstperson_lefthand': HAND_FP,

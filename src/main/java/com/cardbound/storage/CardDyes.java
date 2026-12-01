@@ -23,6 +23,10 @@ public final class CardDyes {
     public static final RegistryObject<RecipeSerializer<SetDeckBoxRecipe>> SET_DECK_BOX =
             SERIALIZERS.register("set_deck_box", () -> new SimpleCraftingRecipeSerializer<>(SetDeckBoxRecipe::new));
 
+    /** Nine booster packs of one kind in a 3 x 3 grid make that pack's booster box. */
+    public static final RegistryObject<RecipeSerializer<com.cardbound.sets.BoosterBoxRecipe>> BOOSTER_BOX =
+            SERIALIZERS.register("booster_box", () -> new SimpleCraftingRecipeSerializer<>(com.cardbound.sets.BoosterBoxRecipe::new));
+
     /** A water cauldron washes the dye off one item and uses a level of water. Put it in {@code CauldronInteraction.WATER} for your item. */
     public static final CauldronInteraction WASH = (state, level, pos, player, hand, stack) -> {
         if (!(stack.getItem() instanceof CardDyeable d) || !d.hasCustomColor(stack)) return InteractionResult.PASS;
