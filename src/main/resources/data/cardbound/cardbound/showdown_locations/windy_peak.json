@@ -1,0 +1,9 @@
+{
+  "name": "Windy Peak",
+  "description": "Mythic cards get -1 Power this round.",
+  "effect": {
+    "kind": "type_modifier",
+    "type": "mythic",
+    "power": -1
+  }
+}

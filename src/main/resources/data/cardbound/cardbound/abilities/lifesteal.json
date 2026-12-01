@@ -1,0 +1,15 @@
+{
+  "name": "Lifesteal",
+  "tag": "LST",
+  "description": "Heals for the damage it deals.",
+  "timing": "battle",
+  "price": 1,
+  "when": "attack",
+  "effects": [
+    {
+      "action": "heal",
+      "target": "self",
+      "amount": "damage_dealt"
+    }
+  ]
+}

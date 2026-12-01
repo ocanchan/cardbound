@@ -1,0 +1,14 @@
+{
+  "name": "Regenerate",
+  "tag": "REG",
+  "description": "Heals 1 health every turn.",
+  "timing": "aftermath",
+  "price": 1,
+  "effects": [
+    {
+      "action": "heal",
+      "target": "self",
+      "amount": 1
+    }
+  ]
+}

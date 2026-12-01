@@ -1,0 +1,15 @@
+{
+  "priority": 0,
+  "match": {
+    "sets": [
+      "overworld"
+    ],
+    "item_prefixes": [
+      "cardbound:overworld_"
+    ]
+  },
+  "outline": "#123A14",
+  "rim": "#2F8F32",
+  "field": "#1F5F22",
+  "emblem": "#FFD24D"
+}

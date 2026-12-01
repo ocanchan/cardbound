@@ -1,0 +1,7 @@
+{
+  "kind": "location",
+  "name": "Magma Vent",
+  "set": "mypack",
+  "rarity": "rare",
+  "description": "Hot ground: example location from the data-only addon."
+}

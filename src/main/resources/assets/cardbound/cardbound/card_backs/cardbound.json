@@ -1,0 +1,6 @@
+{
+  "_comment": "One back for every card of the Cardbound game (Overworld, Nether, End and the location cards), like several sets of one TCG sharing a back. It beats the per-set colour designs because an item prefix is more specific than a set name. Another game with several sets does the same: one file with item_prefixes (or set_prefixes) for all its sets.",
+  "priority": 0,
+  "match": { "item_prefixes": ["cardbound:"] },
+  "texture": "cardbound:textures/gui/card_back/cardbound.png"
+}

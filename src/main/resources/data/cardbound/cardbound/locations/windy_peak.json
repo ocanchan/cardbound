@@ -1,0 +1,16 @@
+{
+  "name": "Windy Peak",
+  "description": "The wind carries every blow further.",
+  "weight": 1,
+  "scene_like": "overworld",
+  "ability": {
+    "name": "Gale Force",
+    "text": "Every attack here deals 1 more damage.",
+    "effects": [
+      {
+        "type": "damage_change",
+        "amount": 1
+      }
+    ]
+  }
+}

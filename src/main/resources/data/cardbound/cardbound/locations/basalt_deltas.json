@@ -1,0 +1,16 @@
+{
+  "name": "Basalt Deltas",
+  "description": "Ash falls on black stone and lava.",
+  "weight": 1,
+  "scene_like": "nether",
+  "ability": {
+    "name": "Ash Storm",
+    "text": "Attackers hit the enemy with the least health.",
+    "effects": [
+      {
+        "type": "target",
+        "mode": "lowest_hp"
+      }
+    ]
+  }
+}

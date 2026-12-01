@@ -1,0 +1,15 @@
+{
+  "name": "Rage",
+  "tag": "RGE",
+  "description": "+1 attack against a target with more health.",
+  "timing": "battle",
+  "price": 1,
+  "when": "before_attack",
+  "effects": [
+    {
+      "action": "attack_bonus",
+      "amount": 1,
+      "if": "target_has_more_health"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "_comment": "Card back of the base sets: a pixel-art navy back with gold studs and the three set colours under the gem. A whole-card picture, so the colours below are only the fallback if the picture is missing.",
+  "priority": 0,
+  "match": {
+    "sets": [
+      "base"
+    ],
+    "item_prefixes": [
+      "buddycards:buddycard_base"
+    ]
+  },
+  "texture": "cardbound:textures/gui/card_back/base.png",
+  "outline": "#14143A",
+  "rim": "#2E2E7A",
+  "field": "#1D1D55",
+  "emblem": "#FFD24D"
+}

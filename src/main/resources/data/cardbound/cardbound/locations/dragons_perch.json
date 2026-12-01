@@ -1,0 +1,20 @@
+{
+  "name": "Dragon's Perch",
+  "description": "The dragon circles above the fountain.",
+  "weight": 1,
+  "scene_like": "end",
+  "ability": {
+    "name": "Dragon Fire",
+    "text": "Every attack here deals 1 more damage. Attackers hit the enemy with the most health.",
+    "effects": [
+      {
+        "type": "target",
+        "mode": "highest_hp"
+      },
+      {
+        "type": "damage_change",
+        "amount": 1
+      }
+    ]
+  }
+}

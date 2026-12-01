@@ -1,0 +1,20 @@
+{
+  "name": "Outer Islands",
+  "description": "Floating rock, and nothing below it.",
+  "weight": 1,
+  "scene_like": "end",
+  "ability": {
+    "name": "Thin Air",
+    "text": "Only 2 card slots per side. Cards revealed here get +1 attack.",
+    "effects": [
+      {
+        "type": "max_slots",
+        "count": 2
+      },
+      {
+        "type": "attack_on_reveal",
+        "amount": 1
+      }
+    ]
+  }
+}

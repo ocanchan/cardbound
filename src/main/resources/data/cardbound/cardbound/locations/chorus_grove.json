@@ -1,0 +1,16 @@
+{
+  "name": "Chorus Grove",
+  "description": "Purple fruit hangs from tall stalks.",
+  "weight": 1,
+  "scene_like": "end",
+  "ability": {
+    "name": "Chorus Bloom",
+    "text": "At the end of each battle every card here heals 2.",
+    "effects": [
+      {
+        "type": "heal_all",
+        "amount": 2
+      }
+    ]
+  }
+}

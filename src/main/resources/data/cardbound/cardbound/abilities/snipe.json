@@ -1,0 +1,8 @@
+{
+  "name": "Snipe",
+  "tag": "SNP",
+  "description": "If no enemy is here, hits the weakest enemy at another location.",
+  "timing": "passive",
+  "price": 3,
+  "passive": "snipe"
+}

@@ -1,0 +1,15 @@
+{
+  "priority": 0,
+  "match": {
+    "sets": [
+      "holiday"
+    ],
+    "item_prefixes": [
+      "buddycards:buddycard_holiday"
+    ]
+  },
+  "outline": "#10301C",
+  "rim": "#2E7A45",
+  "field": "#1B5230",
+  "emblem": "#FF4040"
+}

@@ -1,0 +1,473 @@
+{
+ "_comment": "Showdown card types. The \"power\" numbers are no longer used: each copy of a card gets a hidden strength tier (fragile to super) when it is pulled from a pack. Edit freely.",
+ "cards": {
+  "buddycards:buddycard_base1": {
+   "type": "machine",
+   "power": 1
+  },
+  "buddycards:buddycard_base2": {
+   "type": "beast",
+   "power": 2
+  },
+  "buddycards:buddycard_base3": {
+   "type": "mythic",
+   "power": 2
+  },
+  "buddycards:buddycard_base4": {
+   "type": "warrior",
+   "power": 1
+  },
+  "buddycards:buddycard_base5": {
+   "type": "phantom",
+   "power": 1
+  },
+  "buddycards:buddycard_base6": {
+   "type": "arcana",
+   "power": 1
+  },
+  "buddycards:buddycard_base7": {
+   "type": "machine",
+   "power": 2
+  },
+  "buddycards:buddycard_base8": {
+   "type": "beast",
+   "power": 1
+  },
+  "buddycards:buddycard_base9": {
+   "type": "mythic",
+   "power": 3
+  },
+  "buddycards:buddycard_base10": {
+   "type": "warrior",
+   "power": 3
+  },
+  "buddycards:buddycard_base11": {
+   "type": "phantom",
+   "power": 3
+  },
+  "buddycards:buddycard_base12": {
+   "type": "arcana",
+   "power": 3
+  },
+  "buddycards:buddycard_base13": {
+   "type": "machine",
+   "power": 3
+  },
+  "buddycards:buddycard_base14": {
+   "type": "beast",
+   "power": 3
+  },
+  "buddycards:buddycard_base15": {
+   "type": "mythic",
+   "power": 3
+  },
+  "buddycards:buddycard_base16": {
+   "type": "warrior",
+   "power": 5
+  },
+  "buddycards:buddycard_base17": {
+   "type": "phantom",
+   "power": 5
+  },
+  "buddycards:buddycard_base18": {
+   "type": "arcana",
+   "power": 5
+  },
+  "buddycards:buddycard_base19": {
+   "type": "machine",
+   "power": 5
+  },
+  "buddycards:buddycard_base20": {
+   "type": "beast",
+   "power": 5
+  },
+  "buddycards:buddycard_base21": {
+   "type": "mythic",
+   "power": 5
+  },
+  "buddycards:buddycard_base22": {
+   "type": "warrior",
+   "power": 6
+  },
+  "buddycards:buddycard_base23": {
+   "type": "phantom",
+   "power": 7
+  },
+  "buddycards:buddycard_base24": {
+   "type": "arcana",
+   "power": 8
+  },
+  "buddycards:buddycard_base25": {
+   "type": "machine",
+   "power": 7
+  },
+  "buddycards:buddycard_base26": {
+   "type": "beast",
+   "power": 7
+  },
+  "buddycards:buddycard_base27": {
+   "type": "mythic",
+   "power": 8
+  },
+  "buddycards:buddycard_base28": {
+   "type": "warrior",
+   "power": 7
+  },
+  "buddycards:buddycard_base29": {
+   "type": "phantom",
+   "power": 7
+  },
+  "buddycards:buddycard_base30": {
+   "type": "arcana",
+   "power": 9
+  },
+  "buddycards:buddycard_base31": {
+   "type": "machine",
+   "power": 9
+  },
+  "buddycards:buddycard_base32": {
+   "type": "beast",
+   "power": 10
+  },
+  "buddycards:buddycard_base33": {
+   "type": "mythic",
+   "power": 9
+  },
+  "buddycards:buddycard_base34": {
+   "type": "warrior",
+   "power": 10
+  },
+  "buddycards:buddycard_base35": {
+   "type": "phantom",
+   "power": 9
+  },
+  "buddycards:buddycard_base36": {
+   "type": "arcana",
+   "power": 10
+  },
+  "buddycards:buddycard_nether1": {
+   "type": "beast",
+   "power": 2
+  },
+  "buddycards:buddycard_nether2": {
+   "type": "mythic",
+   "power": 1
+  },
+  "buddycards:buddycard_nether3": {
+   "type": "warrior",
+   "power": 1
+  },
+  "buddycards:buddycard_nether4": {
+   "type": "phantom",
+   "power": 1
+  },
+  "buddycards:buddycard_nether5": {
+   "type": "arcana",
+   "power": 3
+  },
+  "buddycards:buddycard_nether6": {
+   "type": "machine",
+   "power": 2
+  },
+  "buddycards:buddycard_nether7": {
+   "type": "beast",
+   "power": 3
+  },
+  "buddycards:buddycard_nether8": {
+   "type": "mythic",
+   "power": 3
+  },
+  "buddycards:buddycard_nether9": {
+   "type": "warrior",
+   "power": 3
+  },
+  "buddycards:buddycard_nether10": {
+   "type": "phantom",
+   "power": 4
+  },
+  "buddycards:buddycard_nether11": {
+   "type": "arcana",
+   "power": 4
+  },
+  "buddycards:buddycard_nether12": {
+   "type": "machine",
+   "power": 6
+  },
+  "buddycards:buddycard_nether13": {
+   "type": "beast",
+   "power": 6
+  },
+  "buddycards:buddycard_nether14": {
+   "type": "mythic",
+   "power": 5
+  },
+  "buddycards:buddycard_nether15": {
+   "type": "warrior",
+   "power": 6
+  },
+  "buddycards:buddycard_nether16": {
+   "type": "phantom",
+   "power": 6
+  },
+  "buddycards:buddycard_nether17": {
+   "type": "arcana",
+   "power": 6
+  },
+  "buddycards:buddycard_nether18": {
+   "type": "machine",
+   "power": 8
+  },
+  "buddycards:buddycard_nether19": {
+   "type": "beast",
+   "power": 8
+  },
+  "buddycards:buddycard_nether20": {
+   "type": "mythic",
+   "power": 7
+  },
+  "buddycards:buddycard_nether21": {
+   "type": "warrior",
+   "power": 8
+  },
+  "buddycards:buddycard_nether22": {
+   "type": "phantom",
+   "power": 8
+  },
+  "buddycards:buddycard_nether23": {
+   "type": "arcana",
+   "power": 9
+  },
+  "buddycards:buddycard_nether24": {
+   "type": "machine",
+   "power": 10
+  },
+  "buddycards:buddycard_nether25": {
+   "type": "beast",
+   "power": 9
+  },
+  "buddycards:buddycard_nether26": {
+   "type": "mythic",
+   "power": 9
+  },
+  "buddycards:buddycard_nether27": {
+   "type": "warrior",
+   "power": 10
+  },
+  "buddycards:buddycard_end1": {
+   "type": "arcana",
+   "power": 2
+  },
+  "buddycards:buddycard_end2": {
+   "type": "machine",
+   "power": 1
+  },
+  "buddycards:buddycard_end3": {
+   "type": "beast",
+   "power": 1
+  },
+  "buddycards:buddycard_end4": {
+   "type": "mythic",
+   "power": 1
+  },
+  "buddycards:buddycard_end5": {
+   "type": "warrior",
+   "power": 3
+  },
+  "buddycards:buddycard_end6": {
+   "type": "phantom",
+   "power": 1
+  },
+  "buddycards:buddycard_end7": {
+   "type": "arcana",
+   "power": 4
+  },
+  "buddycards:buddycard_end8": {
+   "type": "machine",
+   "power": 4
+  },
+  "buddycards:buddycard_end9": {
+   "type": "beast",
+   "power": 4
+  },
+  "buddycards:buddycard_end10": {
+   "type": "mythic",
+   "power": 4
+  },
+  "buddycards:buddycard_end11": {
+   "type": "warrior",
+   "power": 4
+  },
+  "buddycards:buddycard_end12": {
+   "type": "phantom",
+   "power": 5
+  },
+  "buddycards:buddycard_end13": {
+   "type": "arcana",
+   "power": 6
+  },
+  "buddycards:buddycard_end14": {
+   "type": "machine",
+   "power": 5
+  },
+  "buddycards:buddycard_end15": {
+   "type": "beast",
+   "power": 7
+  },
+  "buddycards:buddycard_end16": {
+   "type": "mythic",
+   "power": 6
+  },
+  "buddycards:buddycard_end17": {
+   "type": "warrior",
+   "power": 5
+  },
+  "buddycards:buddycard_end18": {
+   "type": "phantom",
+   "power": 8
+  },
+  "buddycards:buddycard_end19": {
+   "type": "arcana",
+   "power": 7
+  },
+  "buddycards:buddycard_end20": {
+   "type": "machine",
+   "power": 8
+  },
+  "buddycards:buddycard_end21": {
+   "type": "beast",
+   "power": 8
+  },
+  "buddycards:buddycard_end22": {
+   "type": "mythic",
+   "power": 7
+  },
+  "buddycards:buddycard_end23": {
+   "type": "warrior",
+   "power": 9
+  },
+  "buddycards:buddycard_end24": {
+   "type": "phantom",
+   "power": 10
+  },
+  "buddycards:buddycard_end25": {
+   "type": "arcana",
+   "power": 10
+  },
+  "buddycards:buddycard_end26": {
+   "type": "machine",
+   "power": 9
+  },
+  "buddycards:buddycard_end27": {
+   "type": "beast",
+   "power": 9
+  },
+  "buddycards:buddycard_cave1": {
+   "type": "warrior",
+   "power": 2
+  },
+  "buddycards:buddycard_cave2": {
+   "type": "phantom",
+   "power": 2
+  },
+  "buddycards:buddycard_cave3": {
+   "type": "arcana",
+   "power": 2
+  },
+  "buddycards:buddycard_cave4": {
+   "type": "machine",
+   "power": 2
+  },
+  "buddycards:buddycard_cave5": {
+   "type": "beast",
+   "power": 2
+  },
+  "buddycards:buddycard_cave6": {
+   "type": "mythic",
+   "power": 2
+  },
+  "buddycards:buddycard_cave7": {
+   "type": "warrior",
+   "power": 4
+  },
+  "buddycards:buddycard_cave8": {
+   "type": "phantom",
+   "power": 4
+  },
+  "buddycards:buddycard_cave9": {
+   "type": "arcana",
+   "power": 4
+  },
+  "buddycards:buddycard_cave10": {
+   "type": "machine",
+   "power": 4
+  },
+  "buddycards:buddycard_cave11": {
+   "type": "beast",
+   "power": 5
+  },
+  "buddycards:buddycard_cave12": {
+   "type": "mythic",
+   "power": 5
+  },
+  "buddycards:buddycard_cave13": {
+   "type": "warrior",
+   "power": 7
+  },
+  "buddycards:buddycard_cave14": {
+   "type": "phantom",
+   "power": 6
+  },
+  "buddycards:buddycard_cave15": {
+   "type": "arcana",
+   "power": 6
+  },
+  "buddycards:buddycard_cave16": {
+   "type": "machine",
+   "power": 6
+  },
+  "buddycards:buddycard_cave17": {
+   "type": "beast",
+   "power": 6
+  },
+  "buddycards:buddycard_cave18": {
+   "type": "mythic",
+   "power": 8
+  },
+  "buddycards:buddycard_cave19": {
+   "type": "warrior",
+   "power": 8
+  },
+  "buddycards:buddycard_cave20": {
+   "type": "phantom",
+   "power": 8
+  },
+  "buddycards:buddycard_cave21": {
+   "type": "arcana",
+   "power": 7
+  },
+  "buddycards:buddycard_cave22": {
+   "type": "machine",
+   "power": 9
+  },
+  "buddycards:buddycard_cave23": {
+   "type": "beast",
+   "power": 10
+  },
+  "buddycards:buddycard_cave24": {
+   "type": "mythic",
+   "power": 10
+  },
+  "buddycards:buddycard_cave25": {
+   "type": "warrior",
+   "power": 10
+  },
+  "buddycards:buddycard_cave26": {
+   "type": "phantom",
+   "power": 10
+  },
+  "buddycards:buddycard_cave27": {
+   "type": "arcana",
+   "power": 9
+  }
+ }
+}

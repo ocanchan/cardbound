@@ -1,0 +1,61 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "sheet": "cardbound:block/booster_box/overworld",
+    "particle": "cardbound:block/booster_box/overworld"
+  },
+  "elements": [
+    {
+      "from": [
+        6,
+        3,
+        4
+      ],
+      "to": [
+        10,
+        5,
+        12
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            12.5,
+            5.75,
+            13.5,
+            7.75
+          ],
+          "texture": "#sheet",
+          "rotation": 180
+        },
+        "north": {
+          "uv": [
+            14.0,
+            5.75,
+            15.0,
+            6.25
+          ],
+          "texture": "#sheet"
+        },
+        "east": {
+          "uv": [
+            14.0,
+            6.5,
+            16.0,
+            7.0
+          ],
+          "texture": "#sheet"
+        },
+        "west": {
+          "uv": [
+            14.0,
+            6.5,
+            16.0,
+            7.0
+          ],
+          "texture": "#sheet"
+        }
+      }
+    }
+  ]
+}

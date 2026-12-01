@@ -1,0 +1,27 @@
+{
+  "namespace": "frostpack",
+  "set": "frost",
+  "title": "Frost",
+  "colors": { "ink": "06121F", "deep": "0F2A42", "field": "1B4A6B", "rim": "2E75A0",
+              "trim": "BFE9FF", "trim_light": "F2FBFF", "trim_dark": "4F8FB8" },
+  "sky": ["25507F", "CDEBFA"],
+  "ground": { "edge": "FFFFFF", "top": ["E4F4FF", "C6E4F5"], "under": ["5F8FAE", "4E7B9A", "74A5C2", "3A5F7C"] },
+  "icon": { "rows": ["a.a.a", ".bbb.", "abwba", ".bbb.", "a.a.a"],
+            "palette": { "a": "BFE9FF", "b": "6FC4F0", "w": "FFFFFF" } },
+  "emblem": { "rows": ["....aa....", "...abwa...", "..abbwba..", ".abbbbwba.", "abbbbbbbwa", "accbbbbbba", ".accbbbba.", "..accbba..", "...acca...", "....aa...."],
+              "palette": { "a": "BFE9FF", "b": "58B4E8", "c": "2A7FB8", "w": "FFFFFF" } },
+  "props": [
+    { "rows": ["....w....", "...wgw...", "...ggg...", "..wgggw..", "..ggggg..", ".wgggggw.", ".ggggggg.", "wgggggggw", "ggggggggg", "....t....", "....t...."],
+      "palette": { "w": "F2FBFF", "g": "1F6E66", "t": "5A3A24" } },
+    { "rows": ["...w...", "..wbw..", "..bbb..", ".wbbbw.", ".bbbbb.", ".bbbbd.", "wbbbbdd", "bbbbbdd", "bbbbddd"],
+      "palette": { "w": "FFFFFF", "b": "8FD4F4", "d": "4E9CCB" } }
+  ],
+  "cards": [
+    { "id": "snow_fox", "kind": "unit", "cost": 2, "rarity": "common",
+      "rows": ["..........", ".o......o.", ".oo....oo.", ".owwwwwwo.", ".wwwwwwww.", ".wkwwwwkw.", ".wwwwwwww.", "..wwkkww..", "...wwww...", "..wwwwww..", ".wwwwwwww.", ".w.w..w.w."],
+      "palette": { "o": "C9D8E6", "w": "FFFFFF", "k": "15202B" } },
+    { "id": "ice_golem", "kind": "unit", "cost": 4, "rarity": "rare" },
+    { "id": "frost_queen", "kind": "unit", "cost": 5, "rarity": "epic" },
+    { "id": "frozen_lake", "kind": "location" }
+  ]
+}

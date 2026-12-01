@@ -1,0 +1,236 @@
+{
+  "textures": {
+    "sheet": "cardbound:item/binder_sheet/overworld",
+    "page": "cardbound:item/binder3d/page",
+    "particle": "cardbound:item/binder_sheet/overworld"
+  },
+  "elements": [
+    {
+      "from": [
+        8,
+        1.5,
+        8
+      ],
+      "to": [
+        17,
+        14.5,
+        8.5
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            0.0,
+            0.0,
+            2.25,
+            3.25
+          ],
+          "texture": "#sheet"
+        },
+        "north": {
+          "uv": [
+            16,
+            0,
+            0,
+            16
+          ],
+          "texture": "#page"
+        },
+        "east": {
+          "uv": [
+            3.0,
+            5.5,
+            4.0,
+            6.5
+          ],
+          "texture": "#sheet"
+        },
+        "west": {
+          "uv": [
+            3.0,
+            5.5,
+            4.0,
+            6.5
+          ],
+          "texture": "#sheet"
+        },
+        "up": {
+          "uv": [
+            3.0,
+            5.5,
+            4.0,
+            6.5
+          ],
+          "texture": "#sheet"
+        },
+        "down": {
+          "uv": [
+            3.0,
+            5.5,
+            4.0,
+            6.5
+          ],
+          "texture": "#sheet"
+        }
+      }
+    },
+    {
+      "from": [
+        10.5,
+        6,
+        8.5
+      ],
+      "to": [
+        14.5,
+        10,
+        8.62
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            0.0,
+            5.5,
+            1.0,
+            6.5
+          ],
+          "texture": "#sheet"
+        }
+      }
+    },
+    {
+      "from": [
+        15.7,
+        1.45,
+        8.2
+      ],
+      "to": [
+        17.05,
+        2.9,
+        8.55
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6.0,
+            5.5,
+            7.0,
+            6.5
+          ],
+          "texture": "#sheet"
+        },
+        "south": {
+          "uv": [
+            6.0,
+            5.5,
+            7.0,
+            6.5
+          ],
+          "texture": "#sheet"
+        },
+        "east": {
+          "uv": [
+            6.0,
+            5.5,
+            7.0,
+            6.5
+          ],
+          "texture": "#sheet"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            5.5,
+            7.0,
+            6.5
+          ],
+          "texture": "#sheet"
+        },
+        "up": {
+          "uv": [
+            6.0,
+            5.5,
+            7.0,
+            6.5
+          ],
+          "texture": "#sheet"
+        },
+        "down": {
+          "uv": [
+            6.0,
+            5.5,
+            7.0,
+            6.5
+          ],
+          "texture": "#sheet"
+        }
+      }
+    },
+    {
+      "from": [
+        15.7,
+        13.1,
+        8.2
+      ],
+      "to": [
+        17.05,
+        14.55,
+        8.55
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6.0,
+            5.5,
+            7.0,
+            6.5
+          ],
+          "texture": "#sheet"
+        },
+        "south": {
+          "uv": [
+            6.0,
+            5.5,
+            7.0,
+            6.5
+          ],
+          "texture": "#sheet"
+        },
+        "east": {
+          "uv": [
+            6.0,
+            5.5,
+            7.0,
+            6.5
+          ],
+          "texture": "#sheet"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            5.5,
+            7.0,
+            6.5
+          ],
+          "texture": "#sheet"
+        },
+        "up": {
+          "uv": [
+            6.0,
+            5.5,
+            7.0,
+            6.5
+          ],
+          "texture": "#sheet"
+        },
+        "down": {
+          "uv": [
+            6.0,
+            5.5,
+            7.0,
+            6.5
+          ],
+          "texture": "#sheet"
+        }
+      }
+    }
+  ]
+}

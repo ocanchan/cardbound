@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "CCC"
+  ],
+  "key": {
+    "G": { "tag": "forge:ingots/gold" },
+    "C": { "item": "minecraft:blue_carpet" }
+  },
+  "result": { "item": "cardbound:fancy_playmat" }
+}

@@ -1,0 +1,221 @@
+{
+ "_comment": "Showdown card types. The \"power\" numbers are no longer used: each copy of a card gets a hidden strength tier (fragile to super) when it is pulled from a pack. Edit freely.",
+ "cards": {
+  "cardbound:zombie": {
+   "type": "phantom",
+   "power": 1
+  },
+  "cardbound:spider": {
+   "type": "beast",
+   "power": 3
+  },
+  "cardbound:creeper": {
+   "type": "machine",
+   "power": 5
+  },
+  "cardbound:skeleton": {
+   "type": "phantom",
+   "power": 3
+  },
+  "cardbound:cow": {
+   "type": "beast",
+   "power": 1
+  },
+  "cardbound:sheep": {
+   "type": "beast",
+   "power": 1
+  },
+  "cardbound:chicken": {
+   "type": "beast",
+   "power": 1
+  },
+  "cardbound:villager": {
+   "type": "neutral",
+   "power": 3
+  },
+  "cardbound:wolf": {
+   "type": "beast",
+   "power": 5
+  },
+  "cardbound:witch": {
+   "type": "arcana",
+   "power": 5
+  },
+  "cardbound:pillager": {
+   "type": "warrior",
+   "power": 5
+  },
+  "cardbound:slime": {
+   "type": "beast",
+   "power": 5
+  },
+  "cardbound:bee": {
+   "type": "beast",
+   "power": 3
+  },
+  "cardbound:iron_golem": {
+   "type": "machine",
+   "power": 8
+  },
+  "cardbound:ravager": {
+   "type": "beast",
+   "power": 8
+  },
+  "cardbound:axolotl": {
+   "type": "beast",
+   "power": 6
+  },
+  "cardbound:elder_guardian": {
+   "type": "mythic",
+   "power": 10
+  },
+  "cardbound:warden": {
+   "type": "mythic",
+   "power": 10
+  },
+  "cardbound:piglin": {
+   "type": "warrior",
+   "power": 1
+  },
+  "cardbound:zombified_piglin": {
+   "type": "phantom",
+   "power": 3
+  },
+  "cardbound:magma_cube": {
+   "type": "arcana",
+   "power": 3
+  },
+  "cardbound:blaze": {
+   "type": "arcana",
+   "power": 3
+  },
+  "cardbound:strider": {
+   "type": "beast",
+   "power": 1
+  },
+  "cardbound:wither_skeleton": {
+   "type": "phantom",
+   "power": 5
+  },
+  "cardbound:hoglin": {
+   "type": "beast",
+   "power": 5
+  },
+  "cardbound:ghast": {
+   "type": "phantom",
+   "power": 5
+  },
+  "cardbound:piglin_brute": {
+   "type": "warrior",
+   "power": 5
+  },
+  "cardbound:zoglin": {
+   "type": "beast",
+   "power": 5
+  },
+  "cardbound:crimson_fungus": {
+   "type": "neutral",
+   "power": 3
+  },
+  "cardbound:soul_wisp": {
+   "type": "phantom",
+   "power": 3
+  },
+  "cardbound:ember": {
+   "type": "arcana",
+   "power": 5
+  },
+  "cardbound:piglin_champion": {
+   "type": "warrior",
+   "power": 8
+  },
+  "cardbound:magma_colossus": {
+   "type": "machine",
+   "power": 8
+  },
+  "cardbound:fortress_guard": {
+   "type": "warrior",
+   "power": 8
+  },
+  "cardbound:wither": {
+   "type": "mythic",
+   "power": 10
+  },
+  "cardbound:wither_rose": {
+   "type": "arcana",
+   "power": 10
+  },
+  "cardbound:endermite": {
+   "type": "beast",
+   "power": 1
+  },
+  "cardbound:enderman": {
+   "type": "phantom",
+   "power": 5
+  },
+  "cardbound:shulker": {
+   "type": "machine",
+   "power": 3
+  },
+  "cardbound:chorus_fruit": {
+   "type": "neutral",
+   "power": 1
+  },
+  "cardbound:ender_pearl": {
+   "type": "arcana",
+   "power": 1
+  },
+  "cardbound:end_stone_brute": {
+   "type": "machine",
+   "power": 3
+  },
+  "cardbound:phantom": {
+   "type": "phantom",
+   "power": 3
+  },
+  "cardbound:dragons_breath": {
+   "type": "arcana",
+   "power": 3
+  },
+  "cardbound:shulker_sentry": {
+   "type": "machine",
+   "power": 5
+  },
+  "cardbound:void_wraith": {
+   "type": "phantom",
+   "power": 5
+  },
+  "cardbound:chorus_plant": {
+   "type": "neutral",
+   "power": 3
+  },
+  "cardbound:end_crystal": {
+   "type": "arcana",
+   "power": 5
+  },
+  "cardbound:void_stalker": {
+   "type": "phantom",
+   "power": 5
+  },
+  "cardbound:end_city_guardian": {
+   "type": "warrior",
+   "power": 8
+  },
+  "cardbound:purpur_knight": {
+   "type": "warrior",
+   "power": 8
+  },
+  "cardbound:ender_lord": {
+   "type": "mythic",
+   "power": 8
+  },
+  "cardbound:ender_dragon": {
+   "type": "mythic",
+   "power": 10
+  },
+  "cardbound:dragon_egg": {
+   "type": "mythic",
+   "power": 10
+  }
+ }
+}

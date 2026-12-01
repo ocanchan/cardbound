@@ -1,0 +1,20 @@
+{
+  "textures": {
+    "mat": "cardbound:block/nether_playmat",
+    "particle": "cardbound:block/nether_playmat"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 0],
+      "to": [16, 1, 16],
+      "faces": {
+        "up":    { "texture": "#mat" },
+        "down":  { "texture": "#mat", "uv": [0, 0, 16, 1] },
+        "north": { "texture": "#mat", "uv": [0, 0, 16, 1] },
+        "south": { "texture": "#mat", "uv": [0, 0, 16, 1] },
+        "east":  { "texture": "#mat", "uv": [0, 0, 16, 1] },
+        "west":  { "texture": "#mat", "uv": [0, 0, 16, 1] }
+      }
+    }
+  ]
+}

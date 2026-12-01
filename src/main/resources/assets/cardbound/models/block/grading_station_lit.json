@@ -1,0 +1,6 @@
+{
+  "parent": "cardbound:block/grading_station",
+  "textures": {
+    "machine": "cardbound:block/grading_station_machine_lit"
+  }
+}

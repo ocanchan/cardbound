@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cardbound:block/card_stand"
+    },
+    "facing=east": {
+      "model": "cardbound:block/card_stand",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "cardbound:block/card_stand",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "cardbound:block/card_stand",
+      "y": 270
+    }
+  }
+}

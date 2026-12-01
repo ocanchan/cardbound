@@ -1,0 +1,9 @@
+{
+  "name": "Basalt Deltas",
+  "description": "Machine cards get -1 Power this round.",
+  "effect": {
+    "kind": "type_modifier",
+    "type": "machine",
+    "power": -1
+  }
+}

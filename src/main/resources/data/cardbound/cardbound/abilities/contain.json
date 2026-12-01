@@ -1,0 +1,9 @@
+{
+  "name": "Contain",
+  "tag": "CNT",
+  "description": "While alive, each side can have only 2 units at this location.",
+  "timing": "passive",
+  "price": 2,
+  "passive": "contain",
+  "value": 2
+}

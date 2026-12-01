@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["GGG", "GPG", "GGG"],
+  "key": { "G": { "item": "minecraft:glass_pane" }, "P": { "item": "minecraft:paper" } },
+  "result": { "item": "cardbound:slab_case", "count": 2 }
+}

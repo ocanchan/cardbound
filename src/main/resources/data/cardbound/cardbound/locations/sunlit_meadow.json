@@ -1,0 +1,16 @@
+{
+  "name": "Sunlit Meadow",
+  "description": "Warm grass and a gentle breeze.",
+  "weight": 1,
+  "scene_like": "overworld",
+  "ability": {
+    "name": "Fresh Start",
+    "text": "Cards revealed here get +1 health.",
+    "effects": [
+      {
+        "type": "hp_on_reveal",
+        "amount": 1
+      }
+    ]
+  }
+}

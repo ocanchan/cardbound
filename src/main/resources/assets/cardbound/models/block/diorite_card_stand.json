@@ -1,0 +1,7 @@
+{
+  "parent": "cardbound:block/stone_card_stand",
+  "textures": {
+    "0": "cardbound:block/diorite_card_stand",
+    "particle": "cardbound:block/diorite_card_stand"
+  }
+}

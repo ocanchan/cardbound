@@ -1,0 +1,15 @@
+{
+  "name": "Growth",
+  "tag": "GRW",
+  "description": "+1 attack and +1 health every turn it survives.",
+  "timing": "aftermath",
+  "price": 2,
+  "effects": [
+    {
+      "action": "buff",
+      "target": "self",
+      "attack": 1,
+      "health": 1
+    }
+  ]
+}

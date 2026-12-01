@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [" X ", "XYX", " X "],
+  "key": {
+    "X": { "tag": "forge:ingots/gold" },
+    "Y": { "item": "minecraft:leather" }
+  },
+  "result": { "item": "cardbound:deck_box" }
+}

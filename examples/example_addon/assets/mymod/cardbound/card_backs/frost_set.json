@@ -1,0 +1,5 @@
+{
+  "priority": 0,
+  "match": { "sets": ["frost"], "item_prefixes": ["mymod:"] },
+  "outline": "#0B2A3A", "rim": "#4FB3D9", "field": "#1B5E7A", "emblem": "#E6F7FF"
+}

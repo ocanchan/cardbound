@@ -1,0 +1,20 @@
+{
+  "name": "Nether Fortress",
+  "description": "Bridges, blades and a lot of blazes.",
+  "weight": 1,
+  "scene_like": "nether",
+  "ability": {
+    "name": "Chokepoint",
+    "text": "Only 3 card slots per side. All attackers hit the front enemy card.",
+    "effects": [
+      {
+        "type": "max_slots",
+        "count": 3
+      },
+      {
+        "type": "target",
+        "mode": "front"
+      }
+    ]
+  }
+}

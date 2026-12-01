@@ -1,0 +1,14 @@
+{
+  "name": "Sap",
+  "tag": "SAP",
+  "description": "On reveal: the strongest enemy here gets -1 attack.",
+  "timing": "reveal",
+  "price": 1,
+  "effects": [
+    {
+      "action": "buff",
+      "target": "strongest_enemy_here",
+      "attack": -1
+    }
+  ]
+}

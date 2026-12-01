@@ -1,0 +1,776 @@
+{
+  "cards": {
+    "cardbound:zombie": {
+      "kind": "unit",
+      "name": "Zombie",
+      "set": "overworld",
+      "rarity": "common",
+      "cost": 1,
+      "attack": 2,
+      "health": 1,
+      "abilities": []
+    },
+    "cardbound:spider": {
+      "kind": "unit",
+      "name": "Spider",
+      "set": "overworld",
+      "rarity": "common",
+      "cost": 2,
+      "attack": 2,
+      "health": 2,
+      "abilities": [
+        "venom"
+      ]
+    },
+    "cardbound:creeper": {
+      "kind": "unit",
+      "name": "Creeper",
+      "set": "overworld",
+      "rarity": "common",
+      "cost": 3,
+      "attack": 3,
+      "health": 2,
+      "abilities": [
+        "revenge"
+      ]
+    },
+    "cardbound:skeleton": {
+      "kind": "unit",
+      "name": "Skeleton",
+      "set": "overworld",
+      "rarity": "common",
+      "cost": 2,
+      "attack": 2,
+      "health": 1,
+      "abilities": [
+        "rage"
+      ]
+    },
+    "cardbound:cow": {
+      "kind": "unit",
+      "name": "Cow",
+      "set": "overworld",
+      "rarity": "common",
+      "cost": 1,
+      "attack": 0,
+      "health": 1,
+      "abilities": [
+        "regenerate"
+      ]
+    },
+    "cardbound:sheep": {
+      "kind": "unit",
+      "name": "Sheep",
+      "set": "overworld",
+      "rarity": "common",
+      "cost": 1,
+      "attack": 1,
+      "health": 1,
+      "abilities": [
+        "taunt"
+      ]
+    },
+    "cardbound:chicken": {
+      "kind": "unit",
+      "name": "Chicken",
+      "set": "overworld",
+      "rarity": "common",
+      "cost": 1,
+      "attack": 0,
+      "health": 1,
+      "abilities": [
+        "shift"
+      ]
+    },
+    "cardbound:villager": {
+      "kind": "unit",
+      "name": "Villager",
+      "set": "overworld",
+      "rarity": "common",
+      "cost": 2,
+      "attack": 1,
+      "health": 2,
+      "abilities": [
+        "rally"
+      ]
+    },
+    "cardbound:wolf": {
+      "kind": "unit",
+      "name": "Wolf",
+      "set": "overworld",
+      "rarity": "uncommon",
+      "cost": 3,
+      "attack": 3,
+      "health": 2,
+      "abilities": [
+        "rally"
+      ]
+    },
+    "cardbound:witch": {
+      "kind": "unit",
+      "name": "Witch",
+      "set": "overworld",
+      "rarity": "uncommon",
+      "cost": 3,
+      "attack": 2,
+      "health": 2,
+      "abilities": [
+        "sap",
+        "stun"
+      ]
+    },
+    "cardbound:pillager": {
+      "kind": "unit",
+      "name": "Pillager",
+      "set": "overworld",
+      "rarity": "uncommon",
+      "cost": 3,
+      "attack": 3,
+      "health": 2,
+      "abilities": [
+        "rage"
+      ]
+    },
+    "cardbound:slime": {
+      "kind": "unit",
+      "name": "Slime",
+      "set": "overworld",
+      "rarity": "uncommon",
+      "cost": 3,
+      "attack": 2,
+      "health": 2,
+      "abilities": [
+        "growth"
+      ]
+    },
+    "cardbound:bee": {
+      "kind": "unit",
+      "name": "Bee",
+      "set": "overworld",
+      "rarity": "uncommon",
+      "cost": 2,
+      "attack": 1,
+      "health": 1,
+      "abilities": [
+        "venom",
+        "swift"
+      ]
+    },
+    "cardbound:iron_golem": {
+      "kind": "unit",
+      "name": "Iron Golem",
+      "set": "overworld",
+      "rarity": "rare",
+      "cost": 4,
+      "attack": 2,
+      "health": 4,
+      "abilities": [
+        "taunt",
+        "shield"
+      ]
+    },
+    "cardbound:ravager": {
+      "kind": "unit",
+      "name": "Ravager",
+      "set": "overworld",
+      "rarity": "rare",
+      "cost": 4,
+      "attack": 4,
+      "health": 2,
+      "abilities": [
+        "stun",
+        "rage"
+      ]
+    },
+    "cardbound:axolotl": {
+      "kind": "unit",
+      "name": "Axolotl",
+      "set": "overworld",
+      "rarity": "rare",
+      "cost": 3,
+      "attack": 2,
+      "health": 2,
+      "abilities": [
+        "regenerate",
+        "lifesteal"
+      ]
+    },
+    "cardbound:elder_guardian": {
+      "kind": "unit",
+      "name": "Elder Guardian",
+      "set": "overworld",
+      "rarity": "epic",
+      "cost": 5,
+      "attack": 3,
+      "health": 4,
+      "abilities": [
+        "thorns",
+        "contain"
+      ]
+    },
+    "cardbound:warden": {
+      "kind": "unit",
+      "name": "Warden",
+      "set": "overworld",
+      "rarity": "epic",
+      "cost": 5,
+      "attack": 4,
+      "health": 3,
+      "abilities": [
+        "swift",
+        "stun"
+      ]
+    },
+    "cardbound:piglin": {
+      "kind": "unit",
+      "name": "Piglin",
+      "set": "nether",
+      "rarity": "common",
+      "cost": 1,
+      "attack": 2,
+      "health": 1,
+      "abilities": []
+    },
+    "cardbound:zombified_piglin": {
+      "kind": "unit",
+      "name": "Zombified Piglin",
+      "set": "nether",
+      "rarity": "common",
+      "cost": 2,
+      "attack": 2,
+      "health": 1,
+      "abilities": [
+        "rage"
+      ]
+    },
+    "cardbound:magma_cube": {
+      "kind": "unit",
+      "name": "Magma Cube",
+      "set": "nether",
+      "rarity": "common",
+      "cost": 2,
+      "attack": 1,
+      "health": 2,
+      "abilities": [
+        "thorns"
+      ]
+    },
+    "cardbound:blaze": {
+      "kind": "unit",
+      "name": "Blaze",
+      "set": "nether",
+      "rarity": "common",
+      "cost": 2,
+      "attack": 2,
+      "health": 1,
+      "abilities": [
+        "ignite"
+      ]
+    },
+    "cardbound:strider": {
+      "kind": "unit",
+      "name": "Strider",
+      "set": "nether",
+      "rarity": "common",
+      "cost": 1,
+      "attack": 0,
+      "health": 1,
+      "abilities": [
+        "regenerate"
+      ]
+    },
+    "cardbound:wither_skeleton": {
+      "kind": "unit",
+      "name": "Wither Skeleton",
+      "set": "nether",
+      "rarity": "common",
+      "cost": 3,
+      "attack": 3,
+      "health": 2,
+      "abilities": [
+        "stun"
+      ]
+    },
+    "cardbound:hoglin": {
+      "kind": "unit",
+      "name": "Hoglin",
+      "set": "nether",
+      "rarity": "common",
+      "cost": 3,
+      "attack": 4,
+      "health": 4,
+      "abilities": []
+    },
+    "cardbound:ghast": {
+      "kind": "unit",
+      "name": "Ghast",
+      "set": "nether",
+      "rarity": "common",
+      "cost": 3,
+      "attack": 2,
+      "health": 1,
+      "abilities": [
+        "snipe"
+      ]
+    },
+    "cardbound:piglin_brute": {
+      "kind": "unit",
+      "name": "Piglin Brute",
+      "set": "nether",
+      "rarity": "uncommon",
+      "cost": 3,
+      "attack": 3,
+      "health": 2,
+      "abilities": [
+        "taunt",
+        "revenge"
+      ]
+    },
+    "cardbound:zoglin": {
+      "kind": "unit",
+      "name": "Zoglin",
+      "set": "nether",
+      "rarity": "uncommon",
+      "cost": 3,
+      "attack": 3,
+      "health": 2,
+      "abilities": [
+        "venom",
+        "rage"
+      ]
+    },
+    "cardbound:crimson_fungus": {
+      "kind": "unit",
+      "name": "Crimson Fungus",
+      "set": "nether",
+      "rarity": "uncommon",
+      "cost": 2,
+      "attack": 1,
+      "health": 1,
+      "abilities": [
+        "growth"
+      ]
+    },
+    "cardbound:soul_wisp": {
+      "kind": "unit",
+      "name": "Soul Wisp",
+      "set": "nether",
+      "rarity": "uncommon",
+      "cost": 2,
+      "attack": 1,
+      "health": 1,
+      "abilities": [
+        "swift"
+      ]
+    },
+    "cardbound:ember": {
+      "kind": "unit",
+      "name": "Ember",
+      "set": "nether",
+      "rarity": "uncommon",
+      "cost": 3,
+      "attack": 2,
+      "health": 2,
+      "abilities": [
+        "ignite",
+        "lifesteal"
+      ]
+    },
+    "cardbound:piglin_champion": {
+      "kind": "unit",
+      "name": "Piglin Champion",
+      "set": "nether",
+      "rarity": "rare",
+      "cost": 4,
+      "attack": 4,
+      "health": 3,
+      "abilities": [
+        "taunt",
+        "rally"
+      ]
+    },
+    "cardbound:magma_colossus": {
+      "kind": "unit",
+      "name": "Magma Colossus",
+      "set": "nether",
+      "rarity": "rare",
+      "cost": 4,
+      "attack": 3,
+      "health": 2,
+      "abilities": [
+        "thorns",
+        "shield"
+      ]
+    },
+    "cardbound:fortress_guard": {
+      "kind": "unit",
+      "name": "Fortress Guard",
+      "set": "nether",
+      "rarity": "rare",
+      "cost": 4,
+      "attack": 3,
+      "health": 2,
+      "abilities": [
+        "last_stand",
+        "ignite"
+      ]
+    },
+    "cardbound:wither": {
+      "kind": "unit",
+      "name": "Wither",
+      "set": "nether",
+      "rarity": "epic",
+      "cost": 5,
+      "attack": 3,
+      "health": 3,
+      "abilities": [
+        "ignite",
+        "stun",
+        "last_stand"
+      ]
+    },
+    "cardbound:wither_rose": {
+      "kind": "unit",
+      "name": "Wither Rose",
+      "set": "nether",
+      "rarity": "epic",
+      "cost": 5,
+      "attack": 4,
+      "health": 3,
+      "abilities": [
+        "venom",
+        "lifesteal",
+        "growth"
+      ]
+    },
+    "cardbound:endermite": {
+      "kind": "unit",
+      "name": "Endermite",
+      "set": "end",
+      "rarity": "common",
+      "cost": 1,
+      "attack": 2,
+      "health": 1,
+      "abilities": []
+    },
+    "cardbound:enderman": {
+      "kind": "unit",
+      "name": "Enderman",
+      "set": "end",
+      "rarity": "common",
+      "cost": 3,
+      "attack": 2,
+      "health": 2,
+      "abilities": [
+        "shift",
+        "rage"
+      ]
+    },
+    "cardbound:shulker": {
+      "kind": "unit",
+      "name": "Shulker",
+      "set": "end",
+      "rarity": "common",
+      "cost": 2,
+      "attack": 1,
+      "health": 1,
+      "abilities": [
+        "shield"
+      ]
+    },
+    "cardbound:chorus_fruit": {
+      "kind": "unit",
+      "name": "Chorus Fruit",
+      "set": "end",
+      "rarity": "common",
+      "cost": 1,
+      "attack": 0,
+      "health": 1,
+      "abilities": [
+        "regenerate"
+      ]
+    },
+    "cardbound:ender_pearl": {
+      "kind": "unit",
+      "name": "Ender Pearl",
+      "set": "end",
+      "rarity": "common",
+      "cost": 1,
+      "attack": 0,
+      "health": 1,
+      "abilities": [
+        "shift"
+      ]
+    },
+    "cardbound:end_stone_brute": {
+      "kind": "unit",
+      "name": "End Stone Brute",
+      "set": "end",
+      "rarity": "common",
+      "cost": 2,
+      "attack": 3,
+      "health": 2,
+      "abilities": []
+    },
+    "cardbound:phantom": {
+      "kind": "unit",
+      "name": "Phantom",
+      "set": "end",
+      "rarity": "common",
+      "cost": 2,
+      "attack": 2,
+      "health": 1,
+      "abilities": [
+        "rage"
+      ]
+    },
+    "cardbound:dragons_breath": {
+      "kind": "unit",
+      "name": "Dragon's Breath",
+      "set": "end",
+      "rarity": "common",
+      "cost": 2,
+      "attack": 1,
+      "health": 2,
+      "abilities": [
+        "ignite"
+      ]
+    },
+    "cardbound:shulker_sentry": {
+      "kind": "unit",
+      "name": "Shulker Sentry",
+      "set": "end",
+      "rarity": "uncommon",
+      "cost": 3,
+      "attack": 2,
+      "health": 2,
+      "abilities": [
+        "taunt",
+        "shield"
+      ]
+    },
+    "cardbound:void_wraith": {
+      "kind": "unit",
+      "name": "Void Wraith",
+      "set": "end",
+      "rarity": "uncommon",
+      "cost": 3,
+      "attack": 2,
+      "health": 2,
+      "abilities": [
+        "sap",
+        "stun"
+      ]
+    },
+    "cardbound:chorus_plant": {
+      "kind": "unit",
+      "name": "Chorus Plant",
+      "set": "end",
+      "rarity": "uncommon",
+      "cost": 2,
+      "attack": 1,
+      "health": 1,
+      "abilities": [
+        "growth"
+      ]
+    },
+    "cardbound:end_crystal": {
+      "kind": "unit",
+      "name": "End Crystal",
+      "set": "end",
+      "rarity": "uncommon",
+      "cost": 3,
+      "attack": 2,
+      "health": 2,
+      "abilities": [
+        "revenge",
+        "thorns"
+      ]
+    },
+    "cardbound:void_stalker": {
+      "kind": "unit",
+      "name": "Void Stalker",
+      "set": "end",
+      "rarity": "uncommon",
+      "cost": 3,
+      "attack": 2,
+      "health": 1,
+      "abilities": [
+        "snipe"
+      ]
+    },
+    "cardbound:end_city_guardian": {
+      "kind": "unit",
+      "name": "End City Guardian",
+      "set": "end",
+      "rarity": "rare",
+      "cost": 4,
+      "attack": 2,
+      "health": 3,
+      "abilities": [
+        "taunt",
+        "shield",
+        "regenerate"
+      ]
+    },
+    "cardbound:purpur_knight": {
+      "kind": "unit",
+      "name": "Purpur Knight",
+      "set": "end",
+      "rarity": "rare",
+      "cost": 4,
+      "attack": 3,
+      "health": 3,
+      "abilities": [
+        "rally",
+        "last_gift"
+      ]
+    },
+    "cardbound:ender_lord": {
+      "kind": "unit",
+      "name": "Ender Lord",
+      "set": "end",
+      "rarity": "rare",
+      "cost": 4,
+      "attack": 3,
+      "health": 2,
+      "abilities": [
+        "shift",
+        "swift"
+      ]
+    },
+    "cardbound:ender_dragon": {
+      "kind": "unit",
+      "name": "Ender Dragon",
+      "set": "end",
+      "rarity": "epic",
+      "cost": 5,
+      "attack": 3,
+      "health": 3,
+      "abilities": [
+        "swift",
+        "ignite",
+        "lifesteal"
+      ]
+    },
+    "cardbound:dragon_egg": {
+      "kind": "unit",
+      "name": "Dragon Egg",
+      "set": "end",
+      "rarity": "epic",
+      "cost": 5,
+      "attack": 2,
+      "health": 3,
+      "abilities": [
+        "growth",
+        "last_stand",
+        "regenerate"
+      ]
+    },
+    "cardbound:sunlit_meadow": {
+      "kind": "location",
+      "name": "Sunlit Meadow",
+      "set": "overworld",
+      "rarity": "rare",
+      "description": "Fresh Start: Cards revealed here get +1 health."
+    },
+    "cardbound:quiet_village": {
+      "kind": "location",
+      "name": "Quiet Village",
+      "set": "overworld",
+      "rarity": "rare",
+      "description": "Safe Haven: Only 3 card slots per side. At the end of each battle every card here heals 1."
+    },
+    "cardbound:dark_forest": {
+      "kind": "location",
+      "name": "Dark Forest",
+      "set": "overworld",
+      "rarity": "rare",
+      "description": "Bloodlust: Cards revealed here get +1 attack and -1 health."
+    },
+    "cardbound:windy_peak": {
+      "kind": "location",
+      "name": "Windy Peak",
+      "set": "overworld",
+      "rarity": "rare",
+      "description": "Gale Force: Every attack here deals 1 more damage."
+    },
+    "cardbound:desert_temple": {
+      "kind": "location",
+      "name": "Desert Temple",
+      "set": "overworld",
+      "rarity": "rare",
+      "description": "Trapped Floor: When a card is defeated here, every enemy card of its owner here takes 1 damage."
+    },
+    "cardbound:nether_wastes": {
+      "kind": "location",
+      "name": "Nether Wastes",
+      "set": "nether",
+      "rarity": "rare",
+      "description": "Scorched: At the end of each battle every card here takes 1 damage."
+    },
+    "cardbound:crimson_forest": {
+      "kind": "location",
+      "name": "Crimson Forest",
+      "set": "nether",
+      "rarity": "rare",
+      "description": "Spore Rush: Cards revealed here get +1 attack."
+    },
+    "cardbound:warped_forest": {
+      "kind": "location",
+      "name": "Warped Forest",
+      "set": "nether",
+      "rarity": "rare",
+      "description": "Calm Spores: At the end of each battle every card here heals 1."
+    },
+    "cardbound:basalt_deltas": {
+      "kind": "location",
+      "name": "Basalt Deltas",
+      "set": "nether",
+      "rarity": "rare",
+      "description": "Ash Storm: Attackers hit the enemy with the least health."
+    },
+    "cardbound:nether_fortress": {
+      "kind": "location",
+      "name": "Nether Fortress",
+      "set": "nether",
+      "rarity": "rare",
+      "description": "Chokepoint: Only 3 card slots per side. All attackers hit the front enemy card."
+    },
+    "cardbound:outer_islands": {
+      "kind": "location",
+      "name": "Outer Islands",
+      "set": "end",
+      "rarity": "rare",
+      "description": "Thin Air: Only 2 card slots per side. Cards revealed here get +1 attack."
+    },
+    "cardbound:end_city": {
+      "kind": "location",
+      "name": "End City",
+      "set": "end",
+      "rarity": "rare",
+      "description": "Fortified: Cards revealed here get +1 health."
+    },
+    "cardbound:chorus_grove": {
+      "kind": "location",
+      "name": "Chorus Grove",
+      "set": "end",
+      "rarity": "rare",
+      "description": "Chorus Bloom: At the end of each battle every card here heals 2."
+    },
+    "cardbound:the_void": {
+      "kind": "location",
+      "name": "The Void",
+      "set": "end",
+      "rarity": "rare",
+      "description": "Falling Rocks: When a card is defeated here, every enemy card of its owner here takes 2 damage."
+    },
+    "cardbound:dragons_perch": {
+      "kind": "location",
+      "name": "Dragon's Perch",
+      "set": "end",
+      "rarity": "rare",
+      "description": "Dragon Fire: Every attack here deals 1 more damage. Attackers hit the enemy with the most health."
+    }
+  }
+}

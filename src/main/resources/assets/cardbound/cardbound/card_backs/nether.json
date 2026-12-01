@@ -1,0 +1,15 @@
+{
+  "priority": 0,
+  "match": {
+    "sets": [
+      "nether"
+    ],
+    "item_prefixes": [
+      "buddycards:buddycard_nether"
+    ]
+  },
+  "outline": "#3A0F0F",
+  "rim": "#9A221C",
+  "field": "#5E1511",
+  "emblem": "#FFA030"
+}

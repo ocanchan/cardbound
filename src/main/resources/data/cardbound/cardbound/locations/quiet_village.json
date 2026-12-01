@@ -1,0 +1,20 @@
+{
+  "name": "Quiet Village",
+  "description": "Smoke drifts from a few chimneys.",
+  "weight": 1,
+  "scene_like": "overworld",
+  "ability": {
+    "name": "Safe Haven",
+    "text": "Only 3 card slots per side. At the end of each battle every card here heals 1.",
+    "effects": [
+      {
+        "type": "heal_all",
+        "amount": 1
+      },
+      {
+        "type": "max_slots",
+        "count": 3
+      }
+    ]
+  }
+}

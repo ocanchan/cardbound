@@ -1,0 +1,27 @@
+# Builds the mod in the cloud (useful when you have no PC): upload the project to a GitHub repository and open the Actions tab.
+# Needs the two jars in libs/ (see libs/PUT_JARS_HERE.txt): player-animation-lib is required, Buddycards is optional.
+name: build
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.8"
+      - name: What is in libs/
+        run: ls -l libs
+      - name: Build, then run the plain-Java rules tests
+        run: gradle build coreTests defTests --no-daemon --stacktrace
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: cardbound-jar
+          path: build/libs/*.jar

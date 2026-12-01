@@ -1,0 +1,396 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "sheet": "cardbound:block/booster_box/overworld",
+    "particle": "cardbound:block/booster_box/overworld"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        0,
+        3
+      ],
+      "to": [
+        14,
+        1,
+        13
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            3.5,
+            5.75,
+            6.5,
+            8.25
+          ],
+          "texture": "#sheet",
+          "rotation": 180
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        0,
+        2
+      ],
+      "to": [
+        2,
+        7,
+        14
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            7.0,
+            3.5,
+            10.0,
+            5.25
+          ],
+          "texture": "#sheet"
+        },
+        "east": {
+          "uv": [
+            0.0,
+            5.75,
+            3.0,
+            7.5
+          ],
+          "texture": "#sheet"
+        },
+        "up": {
+          "uv": [
+            11.25,
+            6.0,
+            11.5,
+            6.25
+          ],
+          "texture": "#sheet"
+        },
+        "north": {
+          "uv": [
+            11.25,
+            6.0,
+            11.5,
+            6.25
+          ],
+          "texture": "#sheet"
+        },
+        "south": {
+          "uv": [
+            11.25,
+            6.0,
+            11.5,
+            6.25
+          ],
+          "texture": "#sheet"
+        }
+      }
+    },
+    {
+      "from": [
+        14,
+        0,
+        2
+      ],
+      "to": [
+        15,
+        7,
+        14
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            10.5,
+            3.5,
+            13.5,
+            5.25
+          ],
+          "texture": "#sheet"
+        },
+        "west": {
+          "uv": [
+            0.0,
+            5.75,
+            3.0,
+            7.5
+          ],
+          "texture": "#sheet"
+        },
+        "up": {
+          "uv": [
+            11.25,
+            6.0,
+            11.5,
+            6.25
+          ],
+          "texture": "#sheet"
+        },
+        "north": {
+          "uv": [
+            11.25,
+            6.0,
+            11.5,
+            6.25
+          ],
+          "texture": "#sheet"
+        },
+        "south": {
+          "uv": [
+            11.25,
+            6.0,
+            11.5,
+            6.25
+          ],
+          "texture": "#sheet"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        0,
+        2
+      ],
+      "to": [
+        14,
+        5,
+        3
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0.0,
+            3.5,
+            3.0,
+            4.75
+          ],
+          "texture": "#sheet"
+        },
+        "south": {
+          "uv": [
+            0.0,
+            6.25,
+            3.0,
+            7.5
+          ],
+          "texture": "#sheet"
+        },
+        "up": {
+          "uv": [
+            11.25,
+            6.0,
+            11.5,
+            6.25
+          ],
+          "texture": "#sheet"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        0,
+        13
+      ],
+      "to": [
+        14,
+        7,
+        14
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            3.5,
+            3.5,
+            6.5,
+            5.25
+          ],
+          "texture": "#sheet"
+        },
+        "north": {
+          "uv": [
+            0.0,
+            5.75,
+            3.0,
+            7.5
+          ],
+          "texture": "#sheet"
+        },
+        "up": {
+          "uv": [
+            11.25,
+            6.0,
+            11.5,
+            6.25
+          ],
+          "texture": "#sheet"
+        }
+      }
+    },
+    {
+      "from": [
+        1,
+        7,
+        2
+      ],
+      "to": [
+        15,
+        8,
+        14
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            8.0,
+            0.0,
+            11.5,
+            3.0
+          ],
+          "texture": "#sheet",
+          "rotation": 180
+        },
+        "down": {
+          "uv": [
+            12.0,
+            0.0,
+            15.5,
+            3.0
+          ],
+          "texture": "#sheet"
+        },
+        "north": {
+          "uv": [
+            11.25,
+            6.0,
+            11.5,
+            6.25
+          ],
+          "texture": "#sheet"
+        },
+        "south": {
+          "uv": [
+            11.25,
+            6.0,
+            11.5,
+            6.25
+          ],
+          "texture": "#sheet"
+        },
+        "east": {
+          "uv": [
+            11.25,
+            6.0,
+            11.5,
+            6.25
+          ],
+          "texture": "#sheet"
+        },
+        "west": {
+          "uv": [
+            11.25,
+            6.0,
+            11.5,
+            6.25
+          ],
+          "texture": "#sheet"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        5,
+        2
+      ],
+      "to": [
+        14,
+        7,
+        3
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7.0,
+            5.75,
+            10.0,
+            6.25
+          ],
+          "texture": "#sheet"
+        },
+        "east": {
+          "uv": [
+            11.25,
+            6.0,
+            11.5,
+            6.25
+          ],
+          "texture": "#sheet"
+        },
+        "west": {
+          "uv": [
+            11.25,
+            6.0,
+            11.5,
+            6.25
+          ],
+          "texture": "#sheet"
+        }
+      }
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "scale": [
+        0.62,
+        0.62,
+        0.62
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "scale": [
+        0.55,
+        0.55,
+        0.55
+      ]
+    },
+    "ground": {
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    "thirdperson_righthand": {
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "scale": [
+        0.45,
+        0.45,
+        0.45
+      ]
+    }
+  }
+}

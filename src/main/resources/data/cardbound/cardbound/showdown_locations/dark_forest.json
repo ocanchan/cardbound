@@ -1,0 +1,9 @@
+{
+  "name": "Dark Forest",
+  "description": "Phantom cards get +1 Power this round.",
+  "effect": {
+    "kind": "type_modifier",
+    "type": "phantom",
+    "power": 1
+  }
+}

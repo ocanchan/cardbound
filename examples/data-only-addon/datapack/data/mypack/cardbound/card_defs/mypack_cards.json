@@ -1,0 +1,34 @@
+{
+  "cards": {
+    "ember_drake": {
+      "kind": "unit",
+      "name": "Ember Drake",
+      "set": "mypack",
+      "rarity": "epic",
+      "cost": 5,
+      "attack": 5,
+      "health": 4,
+      "abilities": []
+    },
+    "cave_bat": {
+      "kind": "unit",
+      "name": "Cave Bat",
+      "set": "mypack",
+      "rarity": "common",
+      "cost": 1,
+      "attack": 1,
+      "health": 2,
+      "abilities": []
+    },
+    "stone_golem": {
+      "kind": "unit",
+      "name": "Stone Golem",
+      "set": "mypack",
+      "rarity": "rare",
+      "cost": 4,
+      "attack": 3,
+      "health": 5,
+      "abilities": []
+    }
+  }
+}

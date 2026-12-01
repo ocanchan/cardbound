@@ -1,0 +1,8 @@
+{
+  "name": "Frost Nova",
+  "tag": "FRN",
+  "description": "On reveal: all enemies here get -1 attack.",
+  "timing": "reveal",
+  "price": 2,
+  "effects": [ { "action": "buff", "target": "all_enemies_here", "attack": -1 } ]
+}

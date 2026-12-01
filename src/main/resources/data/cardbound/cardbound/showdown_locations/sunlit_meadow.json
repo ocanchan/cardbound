@@ -1,0 +1,9 @@
+{
+  "name": "Sunlit Meadow",
+  "description": "Beast cards get +1 Power this round.",
+  "effect": {
+    "kind": "type_modifier",
+    "type": "beast",
+    "power": 1
+  }
+}

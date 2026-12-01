@@ -1,0 +1,7 @@
+{
+  "name": "Nether Wastes",
+  "description": "The classification advantage cycle is disabled this round: every matchup is x1.",
+  "effect": {
+    "kind": "cycle_disabled"
+  }
+}

@@ -1,0 +1,7 @@
+Compile-time jars (they are not bundled into the mod). Put them in this folder:
+
+  player-animation-lib-forge-1.0.2-rc1+1.20.jar   REQUIRED to compile. Showdown's table mode (duels on the playmats) uses Player Animator.
+                                                  It is also a REQUIRED mod at runtime (players need it installed); for ./gradlew runClient
+                                                  put the same jar in run/mods/.
+  Buddycards-1_20_1-4_3_2.jar                     OPTIONAL. Only to compile src/main/java/com/cardbound/compat/buddycards.
+                                                  The mod runs without Buddycards.

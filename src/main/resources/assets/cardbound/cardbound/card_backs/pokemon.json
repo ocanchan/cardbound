@@ -1,0 +1,11 @@
+{
+  "_comment": "Shipped default for the Pokemon set: blue with a gold rim and a Poke Ball (Cobblemon's own icon when Cobblemon is installed). A Pokemon addon overrides it with its own file at a higher priority.",
+  "priority": -1,
+  "match": { "set_prefixes": ["pokemon", "kanto"] },
+  "outline": "#0B1456",
+  "rim": "#F2B21E",
+  "field": "#2347B8",
+  "panel": "#2F5BD6",
+  "emblem": "#F2B21E",
+  "emblem_texture": "cobblemon:textures/item/poke_balls/poke_ball.png"
+}

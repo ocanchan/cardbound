@@ -1,0 +1,16 @@
+{
+  "name": "Crimson Forest",
+  "description": "Red spores swirl between huge fungi.",
+  "weight": 1,
+  "scene_like": "nether",
+  "ability": {
+    "name": "Spore Rush",
+    "text": "Cards revealed here get +1 attack.",
+    "effects": [
+      {
+        "type": "attack_on_reveal",
+        "amount": 1
+      }
+    ]
+  }
+}

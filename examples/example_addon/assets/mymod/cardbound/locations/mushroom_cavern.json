@@ -1,0 +1,7 @@
+{
+  "sky":       { "top": "#1B1030", "bottom": "#3A1F5C" },
+  "glow":      { "color": "#FF88FF", "x": 0.5, "y": 0.25, "radius": 70, "strength": 0.5, "pulse": true },
+  "ground":    { "textures": ["minecraft:textures/block/mycelium_top.png", "minecraft:textures/block/dirt.png"], "height": 0.2, "tile": 16 },
+  "particles": { "color": "#FFB0FF", "count": 30, "direction": "up", "speed": 0.25, "size": 2 },
+  "vignette":  "#000000"
+}

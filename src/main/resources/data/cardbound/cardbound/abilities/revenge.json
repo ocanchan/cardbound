@@ -1,0 +1,14 @@
+{
+  "name": "Revenge",
+  "tag": "REV",
+  "description": "When defeated, deals 2 damage to whoever defeated it.",
+  "timing": "defeat",
+  "price": 1,
+  "effects": [
+    {
+      "action": "damage",
+      "target": "killer",
+      "amount": 2
+    }
+  ]
+}

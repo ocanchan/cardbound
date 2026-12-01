@@ -1,0 +1,15 @@
+{
+  "priority": 0,
+  "match": {
+    "sets": [
+      "cave"
+    ],
+    "item_prefixes": [
+      "buddycards:buddycard_cave"
+    ]
+  },
+  "outline": "#0B1F22",
+  "rim": "#1E5550",
+  "field": "#123537",
+  "emblem": "#3FE0D0"
+}

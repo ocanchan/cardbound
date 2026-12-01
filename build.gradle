@@ -1,0 +1,66 @@
+plugins {
+    id 'java'
+    id 'eclipse'
+    id 'idea'
+    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
+}
+
+version = '2.0.0'
+group = 'com.cardbound'
+base { archivesName = 'cardbound-1.20.1' }
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+    runs {
+        configureEach {
+            workingDirectory project.file('run')
+            property 'forge.logging.console.level', 'debug'
+            mods { cardbound { source sourceSets.main } }
+        }
+        client {}
+        server { args '--nogui' }
+    }
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.20.1-47.3.0'
+    // Compile-time only jars in libs/ (see libs/PUT_JARS_HERE.txt):
+    //  - player-animation-lib-forge-*.jar: needed to compile the Showdown table (a REQUIRED mod at runtime)
+    //  - Buddycards-1_20_1-4_3_2.jar: only to compile the compat.buddycards package (OPTIONAL at runtime)
+    compileOnly fileTree(dir: 'libs', include: ['*.jar'])
+}
+
+tasks.named('processResources') {
+    from('CHANGELOG.md')                       // bundled so /cardbound changelog can show it in game
+    inputs.property 'version', project.version
+    filesMatching('META-INF/mods.toml') { expand 'version': project.version }
+}
+
+tasks.named('jar') {
+    manifest { attributes 'Implementation-Version': project.version }
+    finalizedBy 'reobfJar'
+}
+
+// Stop early with a clear message instead of dozens of "package dev.kosmx.playerAnim does not exist" errors.
+tasks.named('compileJava') {
+    doFirst {
+        if (fileTree(dir: 'libs', include: ['player-animation-lib*.jar']).isEmpty())
+            throw new GradleException('No player-animation-lib jar in libs/. The Showdown table needs it to compile: see libs/PUT_JARS_HERE.txt.')
+    }
+}
+
+// Plain-Java tests of the Showdown rules (no Minecraft, no JUnit): ./gradlew coreTests
+tasks.register('coreTests', JavaExec) {
+    group = 'verification'
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'com.cardbound.showdown.core.ShowdownCoreTest'
+}
+
+// Plain-Java tests of the card definition rules (no Minecraft): ./gradlew defTests
+tasks.register('defTests', JavaExec) {
+    group = 'verification'
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'com.cardbound.carddef.CardDefRulesTest'
+}

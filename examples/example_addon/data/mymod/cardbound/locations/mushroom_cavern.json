@@ -1,0 +1,13 @@
+{
+  "name": "Mushroom Cavern",
+  "description": "Glowing spores drift through a damp cavern.",
+  "weight": 1,
+  "scene_like": "cave",
+  "ability": {
+    "name": "Spore Bloom",
+    "effects": [
+      { "type": "heal_all", "amount": 1 },
+      { "type": "attack_on_reveal", "amount": -1 }
+    ]
+  }
+}

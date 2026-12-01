@@ -1,0 +1,8 @@
+{
+  "name": "Shield",
+  "tag": "SHD",
+  "description": "Ignores the first hit it takes.",
+  "timing": "passive",
+  "price": 2,
+  "passive": "shield"
+}

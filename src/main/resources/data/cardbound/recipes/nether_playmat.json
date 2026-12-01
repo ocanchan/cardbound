@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " X ",
+    "CCC"
+  ],
+  "key": {
+    "X": { "item": "minecraft:netherrack" },
+    "C": { "item": "minecraft:red_carpet" }
+  },
+  "result": { "item": "cardbound:nether_playmat" }
+}

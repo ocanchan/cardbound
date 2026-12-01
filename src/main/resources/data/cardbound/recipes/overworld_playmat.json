@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " X ",
+    "CCC"
+  ],
+  "key": {
+    "X": { "item": "minecraft:grass_block" },
+    "C": { "item": "minecraft:lime_carpet" }
+  },
+  "result": { "item": "cardbound:overworld_playmat" }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Ignite",
+  "tag": "IGN",
+  "description": "Burns what it hurts: 1 damage a turn for 2 turns.",
+  "timing": "battle",
+  "price": 1,
+  "when": "attack",
+  "effects": [
+    {
+      "action": "status",
+      "target": "hit_target",
+      "status": "burn",
+      "turns": 2
+    }
+  ]
+}

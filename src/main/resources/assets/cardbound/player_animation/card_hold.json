@@ -1,0 +1,26 @@
+{
+  "version": 3,
+  "name": "card_hold",
+  "author": "cardboundshowdown",
+  "description": "Seated, holding a fan of cards in the right hand. Placeholder pose: refine in Blender / Emotecraft creator.",
+  "emote": {
+    "beginTick": 0,
+    "endTick": 40,
+    "stopTick": 40,
+    "isLoop": true,
+    "returnTick": 0,
+    "nsfw": false,
+    "degrees": false,
+    "moves": [
+      { "tick": 0,  "easing": "linear", "turn": 0,
+        "rightArm": { "pitch": -1.15, "yaw": 0.25, "roll": 0.0 },
+        "leftArm":  { "pitch": -0.55, "yaw": -0.2, "roll": 0.0 } },
+      { "tick": 20, "easing": "EASEINOUTSINE", "turn": 0,
+        "rightArm": { "pitch": -1.22, "yaw": 0.22, "roll": 0.0 },
+        "leftArm":  { "pitch": -0.55, "yaw": -0.2, "roll": 0.0 } },
+      { "tick": 40, "easing": "EASEINOUTSINE", "turn": 0,
+        "rightArm": { "pitch": -1.15, "yaw": 0.25, "roll": 0.0 },
+        "leftArm":  { "pitch": -0.55, "yaw": -0.2, "roll": 0.0 } }
+    ]
+  }
+}

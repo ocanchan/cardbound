@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " X ",
+    "CCC"
+  ],
+  "key": {
+    "X": { "item": "minecraft:end_stone" },
+    "C": { "item": "minecraft:purple_carpet" }
+  },
+  "result": { "item": "cardbound:end_playmat" }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "End City",
+  "description": "Purpur towers, shulkers and loot.",
+  "weight": 1,
+  "scene_like": "end",
+  "ability": {
+    "name": "Fortified",
+    "text": "Cards revealed here get +1 health.",
+    "effects": [
+      {
+        "type": "hp_on_reveal",
+        "amount": 1
+      }
+    ]
+  }
+}

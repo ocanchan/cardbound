@@ -1,0 +1,16 @@
+{
+  "name": "The Void",
+  "description": "Step carefully.",
+  "weight": 1,
+  "scene_like": "end",
+  "ability": {
+    "name": "Falling Rocks",
+    "text": "When a card is defeated here, every enemy card of its owner here takes 2 damage.",
+    "effects": [
+      {
+        "type": "hurt_enemies_on_defeat",
+        "amount": 2
+      }
+    ]
+  }
+}

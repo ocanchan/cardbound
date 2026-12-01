@@ -1,0 +1,15 @@
+{
+  "name": "Thorns",
+  "tag": "THN",
+  "description": "When hurt, deals 1 damage back to whoever hurt it.",
+  "timing": "battle",
+  "price": 1,
+  "when": "hit",
+  "effects": [
+    {
+      "action": "damage",
+      "target": "attacker",
+      "amount": 1
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Desert Temple",
+  "description": "Something clicks under the sand.",
+  "weight": 1,
+  "scene_like": "overworld",
+  "ability": {
+    "name": "Trapped Floor",
+    "text": "When a card is defeated here, every enemy card of its owner here takes 1 damage.",
+    "effects": [
+      {
+        "type": "hurt_enemies_on_defeat",
+        "amount": 1
+      }
+    ]
+  }
+}

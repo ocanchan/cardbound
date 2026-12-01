@@ -1,0 +1,13 @@
+{
+  "name": "Last Stand",
+  "tag": "LSD",
+  "description": "Returns once with 1 health instead of being defeated.",
+  "timing": "defeat",
+  "price": 2,
+  "effects": [
+    {
+      "action": "revive",
+      "health": 1
+    }
+  ]
+}

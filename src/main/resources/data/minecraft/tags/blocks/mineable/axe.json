@@ -1,0 +1,31 @@
+{
+  "replace": false,
+  "values": [
+    "cardbound:card_stand",
+    "cardbound:oak_card_display",
+    "cardbound:birch_card_display",
+    "cardbound:spruce_card_display",
+    "cardbound:jungle_card_display",
+    "cardbound:dark_oak_card_display",
+    "cardbound:acacia_card_display",
+    "cardbound:warped_card_display",
+    "cardbound:crimson_card_display",
+    "cardbound:mangrove_card_display",
+    "cardbound:cherry_card_display",
+    "cardbound:bamboo_card_display",
+    "cardbound:grading_station",
+    "cardbound:binder_shelf",
+    "cardbound:binder_lectern",
+    "cardbound:oak_deck_stand",
+    "cardbound:birch_deck_stand",
+    "cardbound:spruce_deck_stand",
+    "cardbound:jungle_deck_stand",
+    "cardbound:dark_oak_deck_stand",
+    "cardbound:acacia_deck_stand",
+    "cardbound:warped_deck_stand",
+    "cardbound:crimson_deck_stand",
+    "cardbound:mangrove_deck_stand",
+    "cardbound:cherry_deck_stand",
+    "cardbound:bamboo_deck_stand"
+  ]
+}

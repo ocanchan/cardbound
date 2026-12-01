@@ -1,0 +1,14 @@
+{
+  "name": "Rally",
+  "tag": "RAL",
+  "description": "On reveal: adjacent allies get +1 attack.",
+  "timing": "reveal",
+  "price": 1,
+  "effects": [
+    {
+      "action": "buff",
+      "target": "adjacent_allies",
+      "attack": 1
+    }
+  ]
+}

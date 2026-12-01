@@ -1,0 +1,8 @@
+{
+  "name": "Taunt",
+  "tag": "TNT",
+  "description": "Enemies at this location must target it.",
+  "timing": "passive",
+  "price": 0,
+  "passive": "taunt"
+}

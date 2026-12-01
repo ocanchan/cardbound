@@ -1,0 +1,120 @@
+{
+  "parent": "block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "sheet": "cardbound:block/booster_box/mystery",
+    "particle": "cardbound:block/booster_box/mystery"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        7,
+        2
+      ],
+      "to": [
+        15,
+        8,
+        14
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            8.0,
+            0.0,
+            11.5,
+            3.0
+          ],
+          "texture": "#sheet",
+          "rotation": 180
+        },
+        "down": {
+          "uv": [
+            12.0,
+            0.0,
+            15.5,
+            3.0
+          ],
+          "texture": "#sheet"
+        },
+        "north": {
+          "uv": [
+            11.25,
+            6.0,
+            11.5,
+            6.25
+          ],
+          "texture": "#sheet"
+        },
+        "south": {
+          "uv": [
+            11.25,
+            6.0,
+            11.5,
+            6.25
+          ],
+          "texture": "#sheet"
+        },
+        "east": {
+          "uv": [
+            11.25,
+            6.0,
+            11.5,
+            6.25
+          ],
+          "texture": "#sheet"
+        },
+        "west": {
+          "uv": [
+            11.25,
+            6.0,
+            11.5,
+            6.25
+          ],
+          "texture": "#sheet"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        5,
+        2
+      ],
+      "to": [
+        14,
+        7,
+        3
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7.0,
+            5.75,
+            10.0,
+            6.25
+          ],
+          "texture": "#sheet"
+        },
+        "east": {
+          "uv": [
+            11.25,
+            6.0,
+            11.5,
+            6.25
+          ],
+          "texture": "#sheet"
+        },
+        "west": {
+          "uv": [
+            11.25,
+            6.0,
+            11.5,
+            6.25
+          ],
+          "texture": "#sheet"
+        }
+      }
+    }
+  ]
+}

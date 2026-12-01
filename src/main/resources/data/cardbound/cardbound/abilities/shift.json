@@ -1,0 +1,12 @@
+{
+  "name": "Shift",
+  "tag": "SFT",
+  "description": "On reveal: moves to the location where you are most behind.",
+  "timing": "reveal",
+  "price": 1,
+  "effects": [
+    {
+      "action": "shift"
+    }
+  ]
+}

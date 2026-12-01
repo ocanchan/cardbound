@@ -1,0 +1,5 @@
+{ "cards": {
+    "mymod:ice_golem":   { "cost": 3, "attack": 2, "health": 2, "abilities": ["mymod:frost_nova"] },
+    "mymod:snow_sprite": { "cost": 1, "attack": 0, "health": 1, "abilities": ["cardbound:rally"] },
+    "mymod:plain_yeti":  { "cost": 2, "attack": 3, "health": 2 }
+} }

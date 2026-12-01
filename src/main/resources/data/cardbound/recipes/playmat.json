@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " N ",
+    "CCC"
+  ],
+  "key": {
+    "N": { "tag": "forge:nuggets/gold" },
+    "C": { "item": "minecraft:green_carpet" }
+  },
+  "result": { "item": "cardbound:playmat" }
+}

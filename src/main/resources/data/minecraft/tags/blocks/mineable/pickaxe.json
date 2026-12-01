@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "cardbound:stone_card_stand",
+    "cardbound:deepslate_card_stand",
+    "cardbound:blackstone_card_stand",
+    "cardbound:andesite_card_stand",
+    "cardbound:diorite_card_stand",
+    "cardbound:granite_card_stand",
+    "cardbound:sandstone_card_stand",
+    "cardbound:red_sandstone_card_stand",
+    "cardbound:prismarine_card_stand",
+    "cardbound:calcite_card_stand",
+    "cardbound:tuff_card_stand",
+    "cardbound:dripstone_card_stand",
+    "cardbound:basalt_card_stand"
+  ]
+}

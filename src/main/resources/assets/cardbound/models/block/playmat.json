@@ -1,0 +1,30 @@
+{
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "mat": "cardbound:block/playmat",
+    "lines": "cardbound:block/playmat_lines",
+    "particle": "cardbound:block/playmat"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 0],
+      "to": [16, 1, 16],
+      "faces": {
+        "up":    { "texture": "#mat", "tintindex": 0 },
+        "down":  { "texture": "#mat", "uv": [0, 0, 16, 1], "tintindex": 0 },
+        "north": { "texture": "#mat", "uv": [0, 0, 16, 1], "tintindex": 0 },
+        "south": { "texture": "#mat", "uv": [0, 0, 16, 1], "tintindex": 0 },
+        "east":  { "texture": "#mat", "uv": [0, 0, 16, 1], "tintindex": 0 },
+        "west":  { "texture": "#mat", "uv": [0, 0, 16, 1], "tintindex": 0 }
+      }
+    },
+    {
+      "from": [0, 1.01, 0],
+      "to": [16, 1.01, 16],
+      "shade": false,
+      "faces": {
+        "up": { "texture": "#lines", "tintindex": 1 }
+      }
+    }
+  ]
+}

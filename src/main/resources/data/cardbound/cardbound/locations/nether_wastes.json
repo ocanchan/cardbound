@@ -1,0 +1,16 @@
+{
+  "name": "Nether Wastes",
+  "description": "Hot air and the smell of sulfur.",
+  "weight": 1,
+  "scene_like": "nether",
+  "ability": {
+    "name": "Scorched",
+    "text": "At the end of each battle every card here takes 1 damage.",
+    "effects": [
+      {
+        "type": "hurt_all",
+        "amount": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Dark Forest",
+  "description": "Nobody comes back the same.",
+  "weight": 1,
+  "scene_like": "overworld",
+  "ability": {
+    "name": "Bloodlust",
+    "text": "Cards revealed here get +1 attack and -1 health.",
+    "effects": [
+      {
+        "type": "attack_on_reveal",
+        "amount": 1
+      },
+      {
+        "type": "hp_on_reveal",
+        "amount": -1
+      }
+    ]
+  }
+}

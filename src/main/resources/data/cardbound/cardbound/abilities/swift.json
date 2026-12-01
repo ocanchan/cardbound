@@ -1,0 +1,8 @@
+{
+  "name": "Swift",
+  "tag": "SWF",
+  "description": "Hits before everyone else; a unit it defeats never hits back.",
+  "timing": "passive",
+  "price": 2,
+  "passive": "swift"
+}

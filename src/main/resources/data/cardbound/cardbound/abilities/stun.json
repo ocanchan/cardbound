@@ -1,0 +1,15 @@
+{
+  "name": "Stun",
+  "tag": "STN",
+  "description": "A unit it hurts cannot attack next turn.",
+  "timing": "battle",
+  "price": 1,
+  "when": "attack",
+  "effects": [
+    {
+      "action": "status",
+      "target": "hit_target",
+      "status": "stun"
+    }
+  ]
+}

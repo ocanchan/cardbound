@@ -1,0 +1,8 @@
+{
+  "name": "Mount",
+  "tag": "MNT",
+  "description": "Deploy a card onto this unit to combine them (one rider; a Mount cannot ride).",
+  "timing": "passive",
+  "price": 0,
+  "passive": "mount"
+}

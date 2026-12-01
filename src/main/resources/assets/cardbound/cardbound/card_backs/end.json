@@ -1,0 +1,15 @@
+{
+  "priority": 0,
+  "match": {
+    "sets": [
+      "end"
+    ],
+    "item_prefixes": [
+      "buddycards:buddycard_end"
+    ]
+  },
+  "outline": "#1E0F3A",
+  "rim": "#6A32A8",
+  "field": "#3E1C6E",
+  "emblem": "#E8B0FF"
+}

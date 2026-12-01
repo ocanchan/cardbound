@@ -1,0 +1,14 @@
+{
+  "name": "Last Gift",
+  "tag": "LGF",
+  "description": "When defeated, your other units here get +1 attack.",
+  "timing": "defeat",
+  "price": 1,
+  "effects": [
+    {
+      "action": "buff",
+      "target": "other_allies_here",
+      "attack": 1
+    }
+  ]
+}

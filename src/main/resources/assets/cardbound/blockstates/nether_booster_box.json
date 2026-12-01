@@ -1,0 +1,840 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "north"
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/shell"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "open": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/lid_open"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "open": "false"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/lid_closed"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "1|2|3|4|5|6|7|8|9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_1"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "2|3|4|5|6|7|8|9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_2"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "3|4|5|6|7|8|9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_3"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "4|5|6|7|8|9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_4"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "5|6|7|8|9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_5"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "6|7|8|9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_6"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "7|8|9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_7"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "8|9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_8"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_9"
+      }
+    },
+    {
+      "when": {
+        "facing": "east"
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/shell",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "open": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/lid_open",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "open": "false"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/lid_closed",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "1|2|3|4|5|6|7|8|9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_1",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "2|3|4|5|6|7|8|9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_2",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "3|4|5|6|7|8|9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_3",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "4|5|6|7|8|9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_4",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "5|6|7|8|9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_5",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "6|7|8|9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_6",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "7|8|9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_7",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "8|9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_8",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_9",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south"
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/shell",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "open": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/lid_open",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "open": "false"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/lid_closed",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "1|2|3|4|5|6|7|8|9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_1",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "2|3|4|5|6|7|8|9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_2",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "3|4|5|6|7|8|9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_3",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "4|5|6|7|8|9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_4",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "5|6|7|8|9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_5",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "6|7|8|9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_6",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "7|8|9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_7",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "8|9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_8",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_9",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west"
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/shell",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "open": "true"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/lid_open",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "open": "false"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/lid_closed",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "1|2|3|4|5|6|7|8|9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_1",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "2|3|4|5|6|7|8|9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_2",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "3|4|5|6|7|8|9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_3",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "4|5|6|7|8|9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_4",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "5|6|7|8|9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_5",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "6|7|8|9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_6",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "7|8|9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_7",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "8|9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_8",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "open": "true"
+          },
+          {
+            "packs": "9"
+          }
+        ]
+      },
+      "apply": {
+        "model": "cardbound:block/booster_box/nether/pack_9",
+        "y": 270
+      }
+    }
+  ]
+}

@@ -1,0 +1,455 @@
+{
+ "cards": {
+  "cardbound:zombie": [
+   1,
+   2,
+   1,
+   []
+  ],
+  "cardbound:spider": [
+   2,
+   2,
+   2,
+   [
+    "venom"
+   ]
+  ],
+  "cardbound:creeper": [
+   3,
+   3,
+   2,
+   [
+    "revenge"
+   ]
+  ],
+  "cardbound:skeleton": [
+   2,
+   2,
+   1,
+   [
+    "rage"
+   ]
+  ],
+  "cardbound:cow": [
+   1,
+   0,
+   1,
+   [
+    "regenerate"
+   ]
+  ],
+  "cardbound:sheep": [
+   1,
+   1,
+   1,
+   [
+    "taunt"
+   ]
+  ],
+  "cardbound:chicken": [
+   1,
+   0,
+   1,
+   [
+    "shift"
+   ]
+  ],
+  "cardbound:villager": [
+   2,
+   1,
+   2,
+   [
+    "rally"
+   ]
+  ],
+  "cardbound:wolf": [
+   3,
+   3,
+   2,
+   [
+    "rally"
+   ]
+  ],
+  "cardbound:witch": [
+   3,
+   2,
+   2,
+   [
+    "sap",
+    "stun"
+   ]
+  ],
+  "cardbound:pillager": [
+   3,
+   3,
+   2,
+   [
+    "rage"
+   ]
+  ],
+  "cardbound:slime": [
+   3,
+   2,
+   2,
+   [
+    "growth"
+   ]
+  ],
+  "cardbound:bee": [
+   2,
+   1,
+   1,
+   [
+    "venom",
+    "swift"
+   ]
+  ],
+  "cardbound:iron_golem": [
+   4,
+   2,
+   4,
+   [
+    "taunt",
+    "shield"
+   ]
+  ],
+  "cardbound:ravager": [
+   4,
+   4,
+   2,
+   [
+    "stun",
+    "rage"
+   ]
+  ],
+  "cardbound:axolotl": [
+   3,
+   2,
+   2,
+   [
+    "regenerate",
+    "lifesteal"
+   ]
+  ],
+  "cardbound:elder_guardian": [
+   5,
+   3,
+   4,
+   [
+    "thorns",
+    "contain"
+   ]
+  ],
+  "cardbound:warden": [
+   5,
+   4,
+   3,
+   [
+    "swift",
+    "stun"
+   ]
+  ],
+  "cardbound:piglin": [
+   1,
+   2,
+   1,
+   []
+  ],
+  "cardbound:zombified_piglin": [
+   2,
+   2,
+   1,
+   [
+    "rage"
+   ]
+  ],
+  "cardbound:magma_cube": [
+   2,
+   1,
+   2,
+   [
+    "thorns"
+   ]
+  ],
+  "cardbound:blaze": [
+   2,
+   2,
+   1,
+   [
+    "ignite"
+   ]
+  ],
+  "cardbound:strider": [
+   1,
+   0,
+   1,
+   [
+    "regenerate"
+   ]
+  ],
+  "cardbound:wither_skeleton": [
+   3,
+   3,
+   2,
+   [
+    "stun"
+   ]
+  ],
+  "cardbound:hoglin": [
+   3,
+   4,
+   4,
+   []
+  ],
+  "cardbound:ghast": [
+   3,
+   2,
+   1,
+   [
+    "snipe"
+   ]
+  ],
+  "cardbound:piglin_brute": [
+   3,
+   3,
+   2,
+   [
+    "taunt",
+    "revenge"
+   ]
+  ],
+  "cardbound:zoglin": [
+   3,
+   3,
+   2,
+   [
+    "venom",
+    "rage"
+   ]
+  ],
+  "cardbound:crimson_fungus": [
+   2,
+   1,
+   1,
+   [
+    "growth"
+   ]
+  ],
+  "cardbound:soul_wisp": [
+   2,
+   1,
+   1,
+   [
+    "swift"
+   ]
+  ],
+  "cardbound:ember": [
+   3,
+   2,
+   2,
+   [
+    "ignite",
+    "lifesteal"
+   ]
+  ],
+  "cardbound:piglin_champion": [
+   4,
+   4,
+   3,
+   [
+    "taunt",
+    "rally"
+   ]
+  ],
+  "cardbound:magma_colossus": [
+   4,
+   3,
+   2,
+   [
+    "thorns",
+    "shield"
+   ]
+  ],
+  "cardbound:fortress_guard": [
+   4,
+   3,
+   2,
+   [
+    "last_stand",
+    "ignite"
+   ]
+  ],
+  "cardbound:wither": [
+   5,
+   3,
+   3,
+   [
+    "ignite",
+    "stun",
+    "last_stand"
+   ]
+  ],
+  "cardbound:wither_rose": [
+   5,
+   4,
+   3,
+   [
+    "venom",
+    "lifesteal",
+    "growth"
+   ]
+  ],
+  "cardbound:endermite": [
+   1,
+   2,
+   1,
+   []
+  ],
+  "cardbound:enderman": [
+   3,
+   2,
+   2,
+   [
+    "shift",
+    "rage"
+   ]
+  ],
+  "cardbound:shulker": [
+   2,
+   1,
+   1,
+   [
+    "shield"
+   ]
+  ],
+  "cardbound:chorus_fruit": [
+   1,
+   0,
+   1,
+   [
+    "regenerate"
+   ]
+  ],
+  "cardbound:ender_pearl": [
+   1,
+   0,
+   1,
+   [
+    "shift"
+   ]
+  ],
+  "cardbound:end_stone_brute": [
+   2,
+   3,
+   2,
+   []
+  ],
+  "cardbound:phantom": [
+   2,
+   2,
+   1,
+   [
+    "rage"
+   ]
+  ],
+  "cardbound:dragons_breath": [
+   2,
+   1,
+   2,
+   [
+    "ignite"
+   ]
+  ],
+  "cardbound:shulker_sentry": [
+   3,
+   2,
+   2,
+   [
+    "taunt",
+    "shield"
+   ]
+  ],
+  "cardbound:void_wraith": [
+   3,
+   2,
+   2,
+   [
+    "sap",
+    "stun"
+   ]
+  ],
+  "cardbound:chorus_plant": [
+   2,
+   1,
+   1,
+   [
+    "growth"
+   ]
+  ],
+  "cardbound:end_crystal": [
+   3,
+   2,
+   2,
+   [
+    "revenge",
+    "thorns"
+   ]
+  ],
+  "cardbound:void_stalker": [
+   3,
+   2,
+   1,
+   [
+    "snipe"
+   ]
+  ],
+  "cardbound:end_city_guardian": [
+   4,
+   2,
+   3,
+   [
+    "taunt",
+    "shield",
+    "regenerate"
+   ]
+  ],
+  "cardbound:purpur_knight": [
+   4,
+   3,
+   3,
+   [
+    "rally",
+    "last_gift"
+   ]
+  ],
+  "cardbound:ender_lord": [
+   4,
+   3,
+   2,
+   [
+    "shift",
+    "swift"
+   ]
+  ],
+  "cardbound:ender_dragon": [
+   5,
+   3,
+   3,
+   [
+    "swift",
+    "ignite",
+    "lifesteal"
+   ]
+  ],
+  "cardbound:dragon_egg": [
+   5,
+   2,
+   3,
+   [
+    "growth",
+    "last_stand",
+    "regenerate"
+   ]
+  ]
+ }
+}

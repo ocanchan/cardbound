@@ -1,0 +1,16 @@
+{
+  "name": "Warped Forest",
+  "description": "A strangely calm corner of the Nether.",
+  "weight": 1,
+  "scene_like": "nether",
+  "ability": {
+    "name": "Calm Spores",
+    "text": "At the end of each battle every card here heals 1.",
+    "effects": [
+      {
+        "type": "heal_all",
+        "amount": 1
+      }
+    ]
+  }
+}

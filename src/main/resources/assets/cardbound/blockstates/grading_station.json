@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "facing=north,part=main,lit=false": {
+      "model": "cardbound:block/grading_station"
+    },
+    "facing=north,part=main,lit=true": {
+      "model": "cardbound:block/grading_station_lit"
+    },
+    "facing=north,part=extension,lit=false": {
+      "model": "cardbound:block/grading_station_extension"
+    },
+    "facing=north,part=extension,lit=true": {
+      "model": "cardbound:block/grading_station_extension"
+    },
+    "facing=east,part=main,lit=false": {
+      "model": "cardbound:block/grading_station",
+      "y": 90
+    },
+    "facing=east,part=main,lit=true": {
+      "model": "cardbound:block/grading_station_lit",
+      "y": 90
+    },
+    "facing=east,part=extension,lit=false": {
+      "model": "cardbound:block/grading_station_extension",
+      "y": 90
+    },
+    "facing=east,part=extension,lit=true": {
+      "model": "cardbound:block/grading_station_extension",
+      "y": 90
+    },
+    "facing=south,part=main,lit=false": {
+      "model": "cardbound:block/grading_station",
+      "y": 180
+    },
+    "facing=south,part=main,lit=true": {
+      "model": "cardbound:block/grading_station_lit",
+      "y": 180
+    },
+    "facing=south,part=extension,lit=false": {
+      "model": "cardbound:block/grading_station_extension",
+      "y": 180
+    },
+    "facing=south,part=extension,lit=true": {
+      "model": "cardbound:block/grading_station_extension",
+      "y": 180
+    },
+    "facing=west,part=main,lit=false": {
+      "model": "cardbound:block/grading_station",
+      "y": 270
+    },
+    "facing=west,part=main,lit=true": {
+      "model": "cardbound:block/grading_station_lit",
+      "y": 270
+    },
+    "facing=west,part=extension,lit=false": {
+      "model": "cardbound:block/grading_station_extension",
+      "y": 270
+    },
+    "facing=west,part=extension,lit=true": {
+      "model": "cardbound:block/grading_station_extension",
+      "y": 270
+    }
+  }
+}

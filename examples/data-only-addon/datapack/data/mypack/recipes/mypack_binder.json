@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "cardbound:binder"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    }
+  ],
+  "result": {
+    "item": "cardbound:set_binder",
+    "count": 1,
+    "nbt": "{BinderSet:\"mypack\",BinderPages:4}"
+  }
+}

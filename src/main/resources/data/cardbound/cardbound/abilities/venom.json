@@ -1,0 +1,15 @@
+{
+  "name": "Venom",
+  "tag": "VEN",
+  "description": "Poisons what it hurts: 1 damage every turn.",
+  "timing": "battle",
+  "price": 0,
+  "when": "attack",
+  "effects": [
+    {
+      "action": "status",
+      "target": "hit_target",
+      "status": "poison"
+    }
+  ]
+}
